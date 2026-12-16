@@ -1,0 +1,57 @@
+# Entorno local completo: base (PostgreSQL + pgvector), Ollama y la API.
+# Los valores vienen del .env de esta carpeta (ver .env.example).
+# Puertos en tu PC elegidos para no chocar con otros proyectos: API 8020, base 5433, Ollama 11435.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: rag-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      TZ: America/Lima
+      PGTZ: America/Lima
+    ports:
+      - "${DB_PORT:-5433}:5432"
+    volumes:
+      - rag-datos:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: rag-ollama
+    restart: unless-stopped
+    environment:
+      OLLAMA_KEEP_ALIVE: 30m
+    ports:
+      - "${OLLAMA_PORT:-11435}:11434"
+    volumes:
+      - rag-ollama:/root/.ollama
+
+  api:
+    build: ./service
+    container_name: rag-api
+    restart: unless-stopped
+    environment:
+      # Dentro de Docker los servicios se llaman por su nombre, no localhost.
+      DATABASE_URL: postgresql+psycopg://${DB_USER}:${DB_PASSWORD}@db:5432/${DB_NAME}
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODELO_CHAT: ${OLLAMA_MODELO_CHAT:-qwen3:0.6b}
+      OLLAMA_MODELO_EMBEDDINGS: ${OLLAMA_MODELO_EMBEDDINGS:-nomic-embed-text}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+    ports:
+      - "${HOST_PORT:-8020}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+
+volumes:
+  rag-datos:
+  rag-ollama:

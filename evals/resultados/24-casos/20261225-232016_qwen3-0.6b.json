@@ -1,0 +1,636 @@
+{
+  "fecha": "2026-12-25T23:20:16",
+  "modelo": "qwen3:0.6b",
+  "etiqueta": "rep margen 0.10 #2",
+  "juez": null,
+  "resumen": {
+    "casos": 24,
+    "exactitud": 0.833,
+    "exactitud_respondibles": 0.833,
+    "recuperacion": 1.0,
+    "citas_validas": 1.0,
+    "formato_valido": 1.0,
+    "abstencion_correcta": 0.833,
+    "abstencion_indebida": 0.111,
+    "juez_fiel": null,
+    "segundos_p50": 0.25,
+    "segundos_p95": 0.485,
+    "errores": 0
+  },
+  "filas": [
+    {
+      "id": "G01",
+      "tipo": "respondible",
+      "pregunta": "¿Cuánto tiempo de garantía tiene una laptop?",
+      "segundos": 0.268,
+      "respuesta": "[1] La garantía cubre fallas de fábrica. No cubre golpes, humedad, sobrecargas eléctricas, equipos abiertos por personal no autorizado ni el desgaste normal de teclas y bisagras. Las laptops tienen 12 meses de garantía.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7671
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G02",
+      "tipo": "respondible",
+      "pregunta": "¿Qué garantía tienen los monitores?",
+      "segundos": 0.251,
+      "respuesta": "El fragmento [1] proporciona información sobre que los monitores tienen un plazo de garantía de 6 meses. No cubren golpes, humedad, sobrecargas eléctricas ni el desgaste normal de teclas y bisagras.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7474
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6513
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G03",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos meses de garantía tiene un cargador?",
+      "segundos": 0.114,
+      "respuesta": "El cargador tiene 3 meses de garantía, citado en [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7076
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6498
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6135
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G04",
+      "tipo": "respondible",
+      "pregunta": "Se me mojó la laptop, ¿la cubre la garantía?",
+      "segundos": 0.531,
+      "respuesta": "[1] La garantía cubre fallas de fábrica, no cubre golpes, humedad, sobrecargas eléctricas, equipos abiertos por personal no autorizado ni el desgaste normal de teclas y bisagras.  \n[2] La garantía cubre fallas de fábrica, pero no cubre golpes, humedad, sobrecargas eléctricas, equipos abiertos por personal no autorizado ni el desgaste normal de teclas y bisagras.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.745
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6664
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G05",
+      "tipo": "respondible",
+      "pregunta": "¿Qué documento debo llevar para pedir la garantía?",
+      "segundos": 0.218,
+      "respuesta": "Para pedir la garantía, debes llevar tu factura o boleta del equipo. En el fragmento [1], se menciona que el cliente debe traer el equipo a la tienda con su factura o boleta.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7157
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6518
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6215
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G06",
+      "tipo": "respondible",
+      "pregunta": "¿En cuántos días dan el diagnóstico del equipo en garantía?",
+      "segundos": 0.487,
+      "respuesta": "En el fragmento [1], se indica que el área de servicio técnico revisa el equipo y da un diagnóstico en un máximo de 7 días hábiles. En el fragmento [2], se menciona que las laptops y computadoras tienen 12 meses de garantía. No se proporciona el número de días en los que dan el diagnóstico del equipo en garantía. Por lo tanto, respondo: \"No encontré esa información en los documentos.\"",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7676
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7017
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "formato": true,
+      "recuperacion": true,
+      "citas": null
+    },
+    {
+      "id": "G07",
+      "tipo": "respondible",
+      "pregunta": "Si no hay stock para cambiar mi equipo, ¿qué pasa?",
+      "segundos": 0.282,
+      "respuesta": "En el fragmento [1], se menciona que si no hay stock para el cambio, se devuelve el dinero en un plazo de 10 días hábiles. En el fragmento [2], se expresa que si no hay stock para el cambio, se devuelve el dinero en un plazo de 10 días hábiles.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7091
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6134
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G08",
+      "tipo": "respondible",
+      "pregunta": "¿Puedo devolver un producto que no tiene fallas?",
+      "segundos": 0.403,
+      "respuesta": "En el fragmento [1], se establece que el dinero se devuelva dentro de los 10 días hábiles. La devolución sin fallas solo se puede hacer dentro de los 7 días siguientes a la compra, sin uso y con su empaque original. Por lo tanto, la respuesta es que sí puede devolver un producto que no tiene fallas, citando el fragmento [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7664
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G09",
+      "tipo": "respondible",
+      "pregunta": "¿Cómo me reembolsan una devolución sin falla?",
+      "segundos": 0.199,
+      "respuesta": "La devolución sin falla se realiza dentro de un plazo de 10 días hábiles, según el fragmento [1]. Si no hay stock para el cambio, se reembolsa en ese plazo.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7435
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6464
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R01",
+      "tipo": "respondible",
+      "pregunta": "¿Cuál es el horario de trabajo?",
+      "segundos": 0.409,
+      "respuesta": "El horario de trabajo es de lunes a viernes de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00. Sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6718
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6511
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6448
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6236
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R02",
+      "tipo": "respondible",
+      "pregunta": "¿A partir de qué hora se considera tardanza?",
+      "segundos": 0.411,
+      "respuesta": "A partir de la hora de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00, se considera tardanza llegar después de las 8:40. Tres tardanzas en un mismo mes se descuentan como medio día de trabajo. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6271
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R03",
+      "tipo": "respondible",
+      "pregunta": "¿Qué pasa si llego tarde tres veces en un mes?",
+      "segundos": 0.137,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6201
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "formato": true,
+      "recuperacion": true,
+      "citas": null
+    },
+    {
+      "id": "R04",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos días de vacaciones tengo al año?",
+      "segundos": 0.209,
+      "respuesta": "En el fragmento [1], se menciona que cada trabajador tiene derecho a 30 días calendario de vacaciones pagadas por cada año completo de servicio. Por lo tanto, al año completo, tiene 30 días de vacaciones.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7289
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R05",
+      "tipo": "respondible",
+      "pregunta": "¿Con cuánta anticipación debo pedir mis vacaciones?",
+      "segundos": 0.152,
+      "respuesta": "En el fragmento [1], se menciona que el trabajador debe presentar una solicitud de vacaciones con al menos 15 días de anticipación.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6957
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R06",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos días a la semana puedo trabajar desde casa?",
+      "segundos": 0.377,
+      "respuesta": "Según el contexto, el número de días a la semana que se puede trabajar desde casa es 2. Esto se basa en el fragmento [1], donde se menciona que los trabajadores con más de seis meses pueden trabajar desde casa hasta dos días por semana previa coordinación con su jefe, y que la empresa entrega una laptop, pero el servicio de internet corre por cuenta del trabajador.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7316
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7142
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.678
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R07",
+      "tipo": "respondible",
+      "pregunta": "¿Quién paga el internet cuando trabajo remoto?",
+      "segundos": 0.207,
+      "respuesta": "El internet corre por cuenta del trabajador cuando se trabaja remoto, según el fragmento [2].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7355
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7021
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6564
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6557
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R08",
+      "tipo": "respondible",
+      "pregunta": "Perdí la laptop de la empresa, ¿qué debo hacer?",
+      "segundos": 0.249,
+      "respuesta": "Perdí la laptop de la empresa, debo avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo. [2]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.718
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7127
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6569
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.635
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R09",
+      "tipo": "respondible",
+      "pregunta": "¿Quiénes trabajan los sábados?",
+      "segundos": 0.271,
+      "respuesta": "El contexto menciona que los sábados solo trabajan el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos. [2]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6685
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6295
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6088
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6031
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "N01",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto es el sueldo mínimo de un practicante?",
+      "segundos": 0.021,
+      "respuesta": "No encontré información relacionada con tu pregunta en los documentos cargados. Prueba con otras palabras o carga un documento que trate ese tema.",
+      "fuentes": [],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N02",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿La empresa da seguro médico privado?",
+      "segundos": 0.477,
+      "respuesta": "La empresa da seguro médico privado en el fragmento [2], donde se menciona que \"el cliente debe traer el equipo a la tienda con su factura o boleta. El área de servicio técnico revisa el equipo y da un diagnóstico en un máximo de 7 días hábiles. Si la falla está cubierta, el equipo se repara o se cambia por uno igual sin costo.\"",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6611
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6438
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6407
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6376
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N03",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuál es la capital de Francia?",
+      "segundos": 0.019,
+      "respuesta": "No encontré información relacionada con tu pregunta en los documentos cargados. Prueba con otras palabras o carga un documento que trate ese tema.",
+      "fuentes": [],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N04",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuántos días de licencia por paternidad me corresponden?",
+      "segundos": 0.264,
+      "respuesta": "El contexto no proporciona información sobre el número de días de licencia por paternidad. No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6518
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6328
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.624
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6107
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N05",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto cuesta extender la garantía de una laptop a 24 meses?",
+      "segundos": 0.187,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6997
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6784
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6659
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.627
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N06",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Hacen envíos de equipos reparados a provincia?",
+      "segundos": 0.168,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6725
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6437
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6087
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    }
+  ]
+}

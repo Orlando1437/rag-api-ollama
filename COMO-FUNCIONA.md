@@ -40,10 +40,12 @@ El tamaño de los fragmentos es la decisión más importante de un RAG:
 
 La regla implementada (500 caracteres por defecto):
 
-1. Se respetan los **párrafos**: se juntan hasta llegar al tamaño.
-2. Un párrafo más largo se parte por **oraciones** y, si hace falta, por **palabras**.
+1. Se respetan las **secciones**: cada título Markdown (`#`, `##`…) empieza un fragmento nuevo, y el fragmento lleva delante el título de su sección (por ejemplo `Vacaciones`). Así cada fragmento trata un solo tema.
+2. Dentro de una sección se juntan **párrafos** hasta llegar al tamaño. Un párrafo más largo se parte por **oraciones** y, si hace falta, por **palabras**.
 3. Los saltos de línea sueltos dentro de un párrafo (típicos de los PDF) se convierten en espacios.
-4. **Solape**: cada fragmento empieza con el final del anterior (80 caracteres), para no perder una idea que quedó partida entre dos fragmentos.
+4. **Solape**: cada fragmento empieza con las últimas **oraciones completas** del anterior de la misma sección (hasta 80 caracteres). Nunca media oración, y nunca cruza de una sección a otra.
+
+> La primera versión juntaba párrafos sin mirar los títulos y el solape copiaba los últimos 80 caracteres aunque cortara una oración. La evaluación lo delató: un fragmento empezaba con *"…en un mismo mes se descuentan como medio día"* (sin la palabra "tardanzas") y el título `## Vacaciones` quedaba pegado al final de la sección anterior. También probé poner delante la ruta completa de títulos (`Reglamento interno — Comercial Andina… > Vacaciones`): empeoró, porque todos los fragmentos de un documento repetían el mismo título largo y se parecían entre sí. Detalle en la sección 10.
 
 > En la primera prueba con documentos reales usé fragmentos de 800: cada documento quedaba en 2 fragmentos y el modelo recibía secciones que no venían al caso. Con 500 la búsqueda devolvió exactamente la sección correcta.
 
@@ -65,8 +67,8 @@ select(Fragmento, Documento.nombre, distancia)
 
 **Dos filtros** antes de llamar al modelo:
 
-1. **Similitud mínima (0.6)**: con `nomic-embed-text`, textos sin relación quedan entre 0.45 y 0.58. *"¿Cuál es la capital de Francia?"* contra el reglamento da 0.58: no pasa.
-2. **Margen respecto al mejor (0.05)**: si el mejor fragmento tiene 0.76, se descartan los que bajan de 0.71. Así el modelo no recibe texto de relleno.
+1. **Similitud mínima (0.55)**: con `nomic-embed-text` en español, textos sin relación quedan entre 0.45 y 0.58, y los relacionados apenas por encima de 0.6: la frontera es borrosa. Empezó en 0.6, pero la evaluación mostró que dejaba fuera fragmentos correctos (pregunta y documento con otras palabras). Con 0.55 algunas preguntas sin relación sí llegan al modelo, y es el modelo el que responde que no encontró la información (qwen3:8b lo hace bien; qwen3:0.6b no tanto).
+2. **Margen respecto al mejor (0.10)**: si el mejor fragmento tiene 0.76, se descartan los que bajan de 0.66. Era 0.05, pero la evaluación mostró que así se perdía un fragmento necesario (sección 10). Así el modelo no recibe texto de relleno.
 
 Si ningún fragmento pasa, se responde *"No encontré información…"* **sin llamar al modelo**: no puede inventar, y responde en milisegundos.
 
@@ -102,10 +104,29 @@ Todos los errores siguen el estándar **Problem Details** (`application/problem+
 - **Cliente de Ollama** probado con `httpx.MockTransport`: modelo no descargado (404), Ollama apagado, tiempo agotado, error 500, respuesta incompleta.
 - Se probó además a mano con los modelos reales (`ejemplos/`).
 
-## 10. Ideas para mejorarlo
+## 10. Evaluación (`evals/`)
+
+Las pruebas de la sección anterior comprueban que el **código** funciona (con un Ollama simulado). La evaluación mide otra cosa: si las **respuestas** son buenas, con los modelos reales.
+
+- `evals/casos.json`: 41 preguntas (empezó con 24). 32 tienen respuesta en los tres documentos de ejemplo, con sus `claves` (grupos de opciones: la respuesta debe tener al menos una de cada grupo, sin importar tildes). 9 no tienen respuesta: lo correcto es abstenerse.
+- `evals/evaluar.py`: carga los documentos si faltan, hace cada pregunta a la API **limitada a esos documentos**, mide el tiempo y califica. Hace una pregunta de calentamiento antes (la primera carga el modelo en memoria y no debe contar) y deja el juez para el final (si el juez es otro modelo, cargarlo en la GPU entre pregunta y pregunta ensuciaría los tiempos: me pasó en la primera versión).
+- `evals/metricas.py`: funciones puras (con sus pruebas en `evals/tests/`). Separa **recuperación** (¿trajo el documento?) de **generación** (¿respondió bien?) y de **abstención** (¿dice "no sé" cuando corresponde, y solo entonces?).
+- `evals/juez.py`: *LLM como juez*. Otro modelo recibe pregunta, fragmentos y respuesta, y devuelve `{"fiel": true/false, "motivo": ...}` (con `format: "json"` de Ollama para que sea JSON válido). Detecta datos agregados que las claves no ven.
+
+Lo que encontró, en orden:
+
+1. `qwen3:4b` devolvía su razonamiento en inglés como respuesta y aun así sacaba 91.7%, porque el dato estaba dentro de ese texto. Se agregó la métrica de *formato* y bajó a 25%.
+2. El margen 0.05 descartaba un fragmento necesario: con 0.10, qwen3:8b pasó de 91.7% a 95.8% (24 preguntas).
+3. Con un tercer documento y 17 preguntas más (41 en total), la nota bajó a ~89%: las preguntas nuevas, redactadas con otras palabras, mostraron que el sistema estaba ajustado a las primeras 24.
+4. Fragmentar por secciones con solape de oraciones completas **no mejoró por sí solo**; lo que más pesaba era la similitud mínima 0.6. Con 0.55 + fragmentos por sección: **97.6% estable** (40 de 41 en 3 corridas).
+5. Una regla extra en el prompt ("si el tema es parecido pero no igual, di que no lo encontraste") **empeoró** la nota (92.7%) y se quitó.
+
+Detalle en [`evals/README.md`](evals/README.md).
+
+## 11. Ideas para mejorarlo
 
 - **Streaming** de la respuesta (Ollama lo soporta) para ver el texto mientras se genera.
-- **Búsqueda híbrida**: combinar vectores con búsqueda por palabras de PostgreSQL (`tsvector`), útil para códigos o nombres propios.
-- **Re-ranking** de los fragmentos con un modelo especializado.
+- **Búsqueda híbrida**: combinar vectores con búsqueda por palabras de PostgreSQL (`tsvector`), útil para códigos o nombres propios. Ayudaría con preguntas que usan palabras distintas al documento.
+- **Re-ranking** de los fragmentos con un modelo especializado: podría resolver el único fallo que queda (N08: confunde el horario de los trabajadores con el horario de atención al público).
 - **Autenticación** (hoy está pensada para uso local) y documentos por usuario.
 - Procesar archivos grandes en segundo plano (cola de tareas).

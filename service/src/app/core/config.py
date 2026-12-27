@@ -46,11 +46,11 @@ DOCUMENTOS_MAX_MB: int = int(os.getenv("DOCUMENTOS_MAX_MB", "5"))
 FRAGMENTO_TAMANO: int = int(os.getenv("FRAGMENTO_TAMANO", "500"))
 FRAGMENTO_SOLAPE: int = int(os.getenv("FRAGMENTO_SOLAPE", "80"))
 BUSQUEDA_MAX_FRAGMENTOS: int = int(os.getenv("BUSQUEDA_MAX_FRAGMENTOS", "4"))
-# Similitud mínima para usar un fragmento. Con nomic-embed-text, textos sin relación
-# suelen quedar entre 0.45 y 0.58, y los relacionados por encima de 0.6.
-BUSQUEDA_MIN_SIMILITUD: float = float(os.getenv("BUSQUEDA_MIN_SIMILITUD", "0.6"))
+# Similitud mínima para usar un fragmento. Con nomic-embed-text en español, textos sin relación
+# suelen quedar entre 0.45 y 0.58 y los relacionados apenas sobre 0.6: 0.55 se eligió con evals/.
+BUSQUEDA_MIN_SIMILITUD: float = float(os.getenv("BUSQUEDA_MIN_SIMILITUD", "0.55"))
 # Además se descartan los fragmentos que quedan muy por debajo del mejor resultado.
-BUSQUEDA_MARGEN_SIMILITUD: float = float(os.getenv("BUSQUEDA_MARGEN_SIMILITUD", "0.05"))
+BUSQUEDA_MARGEN_SIMILITUD: float = float(os.getenv("BUSQUEDA_MARGEN_SIMILITUD", "0.10"))
 
 DEFAULT_PAGE_LIMIT: int = int(os.getenv("DEFAULT_PAGE_LIMIT", "50"))
 MAX_PAGE_LIMIT: int = int(os.getenv("MAX_PAGE_LIMIT", "200"))

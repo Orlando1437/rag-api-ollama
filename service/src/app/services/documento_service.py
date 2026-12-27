@@ -1,4 +1,5 @@
 import hashlib
+import re
 from pathlib import Path
 
 from sqlalchemy import func, select
@@ -26,11 +27,13 @@ from app.services.prompts import PREFIJO_DOCUMENTO
 
 MAX_BYTES = DOCUMENTOS_MAX_MB * 1024 * 1024
 LOTE_EMBEDDINGS = 32  # textos por petición a Ollama
+# Caracteres de control, y los que romperían el atributo documento="..." del prompt.
+_NO_PERMITIDOS_EN_NOMBRE = re.compile(r'[\x00-\x1f\x7f<>"]')
 
 
 def crear(db: Session, ollama: OllamaClient, nombre_archivo: str | None, contenido: bytes) -> Documento:
     """Guarda el documento: extrae el texto, lo fragmenta y calcula un embedding por fragmento."""
-    nombre = Path(nombre_archivo or "").name.strip() or "documento.txt"
+    nombre = _limpiar_nombre(nombre_archivo)
     tipo = extractor.tipo_de(nombre)
     if len(contenido) > MAX_BYTES:
         raise ArchivoMuyGrandeException()
@@ -64,12 +67,20 @@ def crear(db: Session, ollama: OllamaClient, nombre_archivo: str | None, conteni
     return documento
 
 
+def _limpiar_nombre(nombre_archivo: str | None) -> str:
+    """Deja solo el nombre (sin carpetas, sean con / o con \\) y sin caracteres problemáticos."""
+    nombre = Path((nombre_archivo or "").replace("\\", "/")).name
+    return _NO_PERMITIDOS_EN_NOMBRE.sub("_", nombre).strip() or "documento.txt"
+
+
 def listar(
     db: Session, limit: int, offset: int, buscar: str | None = None, estado: str | None = None
 ) -> tuple[list[Documento], int]:
     filtro = select(Documento)
     if buscar:
-        filtro = filtro.where(Documento.nombre.ilike(f"%{buscar.strip()}%"))
+        # autoescape: un "%" o "_" del usuario se busca tal cual, no como comodín.
+        texto = buscar.replace("\x00", "").strip()
+        filtro = filtro.where(Documento.nombre.icontains(texto, autoescape=True))
     if estado:
         filtro = filtro.where(Documento.estado == estado)
     total = db.scalar(select(func.count()).select_from(filtro.subquery()))

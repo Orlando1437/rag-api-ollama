@@ -1,4 +1,5 @@
 """Textos que se envían al modelo."""
+import re
 
 # nomic-embed-text da mejores resultados si se indica qué es cada texto.
 PREFIJO_DOCUMENTO = "search_document: "
@@ -20,9 +21,17 @@ SIN_INFORMACION = (
 )
 
 
+# Un documento no puede abrir ni cerrar las etiquetas que delimitan el contexto.
+_ETIQUETAS = re.compile(r"<(/?)\s*(contexto|fragmento)\b", re.IGNORECASE)
+
+
+def _neutralizar(texto: str) -> str:
+    return _ETIQUETAS.sub(lambda m: f"&lt;{m.group(1)}{m.group(2)}", texto)
+
+
 def armar_mensajes(pregunta: str, fuentes: list[dict]) -> list[dict[str, str]]:
     contexto = "\n".join(
-        f'<fragmento numero="{f["numero"]}" documento="{f["documento"]}">\n{f["texto"]}\n</fragmento>'
+        f'<fragmento numero="{f["numero"]}" documento="{f["documento"]}">\n{_neutralizar(f["texto"])}\n</fragmento>'
         for f in fuentes
     )
     return [

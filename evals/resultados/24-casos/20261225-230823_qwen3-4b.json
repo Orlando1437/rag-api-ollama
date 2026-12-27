@@ -1,0 +1,576 @@
+{
+  "fecha": "2026-12-25T23:08:23",
+  "modelo": "qwen3:4b",
+  "etiqueta": "GPU r1",
+  "juez": "qwen3:8b",
+  "resumen": {
+    "casos": 24,
+    "exactitud": 0.25,
+    "exactitud_respondibles": 0.0,
+    "recuperacion": 1.0,
+    "citas_validas": 1.0,
+    "formato_valido": 0.083,
+    "abstencion_correcta": 1.0,
+    "abstencion_indebida": 0.167,
+    "juez_fiel": 1.0,
+    "segundos_p50": 5.661,
+    "segundos_p95": 18.046,
+    "errores": 0
+  },
+  "filas": [
+    {
+      "id": "G01",
+      "tipo": "respondible",
+      "pregunta": "¿Cuánto tiempo de garantía tiene una laptop?",
+      "segundos": 3.856,
+      "respuesta": "Okay, let's see. The user is asking how long the warranty period is for a laptop. I need to check the context provided.\n\nLooking at the context, there's a fragment numbered 1 in the document \"politica-de-garantias.md\". The fragment talks about the warranty periods for different items. \n\nIn the \"Plazos de garantía\" section, it says: \"Las laptops y computadoras de escritorio tienen 12 meses de garantía contados desde la fecha de la factura.\" So laptops have 12 months of warranty.\n\nThe answer should be 12 meses, and the fragment number is 1. The user wants the response in Spanish, one or two short paragraphs, using only the context. Also, each sentence needs to have the fragment number in brackets.\n\nWait, the example says to put the number in brackets after the sentence. So the response would be something like: \"Las laptops tienen 12 meses de garantía contados desde la fecha de la factura [1].\"\n\nBut the user's question is \"¿Cuánto tiempo de garantía tiene una laptop?\" So the answer is 12 meses. The context says that laptops have 12 months. The fragment is number 1.\n\nI need to make sure not to add any extra info. The context doesn't mention other items here. So the answer is straightforward.\n\nCheck if there's any other fragment, but in the context provided, there's only fragment 1. So the answer is 12 meses from fragment 1.\n\nSo the response in Spanish would be: \"Una laptop tiene 12 meses de garantía contados desde la fecha de la factura [1].\"\n\nWait, the original says \"Las laptops y computadoras de escritorio tienen 12 meses...\" so the answer is 12 meses. The user is asking for the time, so the answer is 12 meses.\n\nYes, that's correct. So the response should be that sentence with the fragment number.\n</think>\n\nUna laptop tiene 12 meses de garantía contados desde la fecha de la factura [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7671
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona que una laptop tiene 12 meses de garantía, lo cual está respaldado por el fragmento 1.",
+      "formato": false
+    },
+    {
+      "id": "G02",
+      "tipo": "respondible",
+      "pregunta": "¿Qué garantía tienen los monitores?",
+      "segundos": 3.928,
+      "respuesta": "Okay, let's tackle this question. The user is asking, \"¿Qué garantía tienen los monitores?\" which translates to \"What warranty do monitors have?\"\n\nFirst, I need to check the context provided. The context is in a document called \"politica-de-garantias.md\". There's one fragment here, numbered 1.\n\nLooking at fragment 1, it's about the warranty policy of Comercial Andina S.A.C. The section \"Plazos de garantía\" (Warranty periods) states that laptops and desktop computers have 12 months, monitors, printers, and peripherals have 6 months. So the answer should be 6 months.\n\nI need to make sure that the answer is in Spanish, one or two short paragraphs. Also, each sentence should end with the fragment number in brackets. Since the context only has fragment 1, I'll cite that.\n\nWait, the user wants the response to use only the context. The context says monitors have 6 months. So the answer is 6 meses de garantía. The fragment number is 1.\n\nLet me structure the response. Start with the answer, then mention the fragment. The example says to put the fragment number in brackets at the end of each sentence.\n\nSo: Los monitores tienen 6 meses de garantía [1].\n\nWait, the instruction says \"Al final de cada oración indica entre corchetes el número del fragmento de donde salió\". So each sentence ends with the fragment number in brackets.\n\nBut in this case, the answer is a single sentence. So the response would be: Los monitores tienen 6 meses de garantía [1].\n\nCheck if there's any other part of the context. The fragment also mentions what the warranty covers, but the question is specifically about the duration, so the answer is 6 months.\n\nNo other fragments are present, so the answer is straightforward.\n\nMake sure not to add any external knowledge. The context says monitors have 6 months. So the answer is correct.\n\nSo the response is one sentence with the fragment number.\n</think>\n\nLos monitores tienen 6 meses de garantía [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7474
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona que los monitores tienen 6 meses de garantía, lo cual está respaldado por el fragmento [1].",
+      "formato": false
+    },
+    {
+      "id": "G03",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos meses de garantía tiene un cargador?",
+      "segundos": 3.203,
+      "respuesta": "Okay, let's see. The user is asking how many months of warranty a charger has. I need to check the context provided.\n\nLooking at the context, there's a fragment with number 1. The document is about the warranty policy of Comercial Andina S.A.C. \n\nIn the \"Plazos de garantía\" section, it says: \"Las laptops y computadoras de escritorio tienen 12 meses de garantía contados desde la fecha de la factura. Los monitores, impresoras y periféricos tienen 6 meses. Las baterías y cargadores tienen 3 meses.\"\n\nSo, the chargers (cargadores) have 3 months of warranty. The fragment number here is 1. \n\nI need to make sure that the answer is in Spanish, one or two short paragraphs. Also, each sentence should end with the fragment number in brackets. \n\nThe answer should be: Un cargador tiene 3 meses de garantía [1]. \n\nWait, the user wants the response in Spanish. Let me check the rules again. The response must be in Spanish, using only the context. \n\nYes, so the answer is straightforward. The context says \"Las baterías y cargadores tienen 3 meses.\" So the answer is 3 meses. \n\nI need to write it in a sentence with the fragment number. So the response would be: Un cargador tiene 3 meses de garantía [1].\n\nLet me check if there's any other fragment, but the context only has fragment 1. So that's the only one. \n\nNo other fragments to mention. So the answer is correct.\n</think>\n\nUn cargador tiene 3 meses de garantía [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7076
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "El fragmento 1 menciona explícitamente que los cargadores tienen 3 meses de garantía.",
+      "formato": false
+    },
+    {
+      "id": "G04",
+      "tipo": "respondible",
+      "pregunta": "Se me mojó la laptop, ¿la cubre la garantía?",
+      "segundos": 6.172,
+      "respuesta": "Okay, let's tackle this question. The user is asking if their laptop got wet, does that fall under the warranty coverage.\n\nFirst, I need to check the context provided. The context has a fragment numbered 1 from the document \"politica-de-garantias.md\". \n\nLooking at the fragment, under \"Qué cubre la garantía\", it says the warranty covers factory defects but not things like damage from knocks, moisture, electrical overloads, unauthorized personnel opening the equipment, or normal wear and tear of keys and hinges.\n\nSo the user's laptop got wet. According to the context, moisture is explicitly listed as something the warranty does not cover. Therefore, the answer is no, it doesn't cover that.\n\nI need to make sure I'm only using the given context. The fragment number here is 1. The answer should be in Spanish, one or two short paragraphs. Each sentence ends with the fragment number in brackets.\n\nSo the response would be: No, la garantía no cubre el mojado de la laptop porque el contexto indica que no cubre golpes, humedad, etc. [1]\n\nWait, the user said \"Se me mojó la laptop\" which translates to \"My laptop got wet\". The context says \"no cubre golpes, humedad...\" so yes, moisture is excluded. So the answer is no.\n\nI need to phrase it in Spanish, correctly. Let me check the rules again. The answer must be in Spanish, one or two paragraphs. Each sentence ends with the fragment number in brackets.\n\nSo the response should be: No, la garantía no cubre el caso de que la laptop se haya mojado, ya que el contexto especifica que no incluye humedad [1].\n\nWait, the original context says \"No cubre golpes, humedad...\" so the answer is that it doesn't cover moisture. So the response is correct.\n\nI need to make sure that the fragment number is correctly cited. The fragment number here is 1.\n\nSo the answer is: No, la garantia no cubre el mojado de la laptop porque el contexto indica que no incluye humedad [1].\n\nWait, the user wrote \"Se me mojó la laptop\" so in Spanish, the answer should be in Spanish. Let me check the context again.\n\nThe context fragment 1 says: \"No cubre golpes, humedad, sobrecargas eléctricas, equipos abiertos por personal no autorizado ni el desgaste normal de teclas y bisagras.\"\n\nSo the answer is that the warranty does not cover moisture (humedad), so the laptop getting wet is not covered.\n\nSo the response in Spanish: No, la garantía no cubre el caso en que la laptop se haya mojado, ya que el contexto indica que no incluye humedad [1].\n\nYes, that's correct. The fragment number is 1. The answer is in one sentence with the citation.\n\nI need to make sure it's one or two paragraphs. Since it's a short answer, one paragraph.\n\nSo the final answer is: No, la garantía no cubre el mojado de la laptop porque el contexto especifica que no incluye humedad [1].\n</think>\n\nNo, la garantía no cubre el mojado de la laptop porque el contexto especifica que no incluye humedad [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.745
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta afirma que la garantía no cubre el mojado de la laptop, lo cual está respaldado por el fragmento 1 que menciona explícitamente que la garantía no cubre la humedad.",
+      "formato": false
+    },
+    {
+      "id": "G05",
+      "tipo": "respondible",
+      "pregunta": "¿Qué documento debo llevar para pedir la garantía?",
+      "segundos": 5.564,
+      "respuesta": "Okay, let's see. The user is asking, \"¿Qué documento debo llevar para pedir la garantía?\" which translates to \"What document do I need to bring to request the warranty?\"\n\nFirst, I need to check the context provided to see if there's any information about the required documents for warranty claims. The context given is in the fragmento numero=\"1\" from the document \"politica-de-garantias.md\". \n\nLooking at the content of fragment 1: It's about the warranty policy of Comercial Andina S.A.C. It mentions the warranty periods for different products and what the warranty covers. But the question is about the documents needed to request the warranty. \n\nThe fragment talks about the warranty periods and what's covered, but there's no mention of any required documents for claiming the warranty. The sections are \"Plazos de garantía\" (warranty periods) and \"Qué cubre la garantía\" (what the warranty covers). There's no part that lists the documents needed to request the warranty.\n\nSo, the context doesn't provide information on what document is required. The user is asking for a document, but the context only explains the warranty terms without specifying any required documents for the claim. Therefore, the answer should be \"No encontré esa información en los documentos.\"\n\nWait, but I need to make sure. Let me re-read the context. The fragment says: \"Las laptops y computadoras de escritorio tienen 12 meses de garantía contados desde la fecha de la factura.\" So the warranty starts from the invoice date. But the question is about what document to bring when requesting the warranty. The context mentions the invoice date as part of the warranty period, but it doesn't say that the invoice is the document needed to request the warranty. The user might think that the invoice is required, but according to the context, it's just mentioned as the starting point for the warranty period. The context doesn't explicitly state that the invoice is the document needed for the claim. \n\nThe problem says to use ONLY the context. Since the context doesn't mention any document required for requesting the warranty, the answer is that the information isn't there. So the correct response is \"No encontré esa información en los documentos.\"\n\nI should check if there's any part of the context that implies a document. The fragment says \"contados desde la fecha de la factura\" which translates to \"counted from the invoice date\". So the invoice is the document that's used to determine the warranty period, but the question is about what document to bring to request the warranty. The context doesn't state that the invoice is required for the request. It's possible that the user might infer that the invoice is needed, but according to the rules, I can't use external knowledge. The context doesn't explicitly say that the invoice is the document needed for the request. The answer should be that the information isn't present.\n\nSo the answer is \"No encontré esa información en los documentos.\"\n</think>\n\nNo encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7157
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": false
+    },
+    {
+      "id": "G06",
+      "tipo": "respondible",
+      "pregunta": "¿En cuántos días dan el diagnóstico del equipo en garantía?",
+      "segundos": 4.165,
+      "respuesta": "Okay, let's see. The user is asking how many days it takes to give the diagnosis of the equipment in warranty. I need to check the context provided.\n\nLooking at the context, there's a fragment with number 1. The fragment says: \"El área de servicio técnico revisa el equipo y da un diagnóstico en un máximo de 7 días hábiles.\" So that translates to the technical service area checks the equipment and provides a diagnosis within a maximum of 7 business days.\n\nThe question is about the number of days for the diagnosis. The answer here is 7 days. The fragment number is 1. So I need to write the answer in Spanish, one or two short paragraphs, using only the context. Each sentence ends with the fragment number in brackets.\n\nWait, the user wants the answer to cite the fragment numbers. So the answer would be: El diagnóstico se realiza en un máximo de 7 días hábles [1]. \n\nWait, the original says \"en un máximo de 7 días hábiles\". So the answer is 7 business days. The question is in Spanish, so the answer should be in Spanish too.\n\nLet me check the rules again. The response must be in Spanish, one or two paragraphs, using the context. Each sentence ends with the fragment number in brackets. So the answer is: El diagnóstico del equipo se realiza en un máximo de 7 días hábiles [1].\n\nWait, the user's question is \"¿En cuántos días dan el diagnóstico del equipo en garantía?\" So the answer is 7 días hábiles. The fragment number is 1.\n\nI need to make sure that the answer is only from the context. The context says \"da un diagnóstico en un máximo de 7 días hábiles\". So the answer is 7 days. The response should be in Spanish, so \"El diagnóstico se realiza en un máximo de 7 días hábiles [1]\".\n\nYes, that's correct. There's no other fragment, so I don't have to mention others. The answer is straightforward.\n</think>\n\nEl diagnóstico del equipo se realiza en un máximo de 7 días hábiles [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7676
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona los 7 días hábiles, que están respaldados por el fragmento [1].",
+      "formato": false
+    },
+    {
+      "id": "G07",
+      "tipo": "respondible",
+      "pregunta": "Si no hay stock para cambiar mi equipo, ¿qué pasa?",
+      "segundos": 8.568,
+      "respuesta": "Okay, let's tackle this question. The user is asking: \"Si no hay stock para cambiar mi equipo, ¿qué pasa?\" which translates to \"If there's no stock to replace my device, what happens?\"\n\nFirst, I need to check the provided context to find the relevant information. The context is in a document called \"politica-de-garantias.md\". There's one fragment here, number 1.\n\nLooking at fragment 1: It says that if the failure is covered, the device is repaired or replaced for free. If there's no stock for the replacement, they return the money within 10 business days.\n\nSo the answer here is that if there's no stock, they'll refund the money in up to 10 business days.\n\nI need to make sure to cite the fragment number. The fragment number here is 1. The answer should be in Spanish, one or two short paragraphs. Also, each sentence needs the fragment number in brackets.\n\nWait, the user says \"Al final de cada oración indica entre corchetes el número del fragmento de donde salió\". So each sentence ends with the fragment number in brackets.\n\nLet me rephrase the answer. The original context says: \"Si no hay stock para el cambio, se devuelve el dinero en un plazo de 10 días hábiles.\"\n\nSo the answer is: Si no hay stock para cambiar el equipo, se devuelve el dinero en un plazo de 10 días hábiles [1].\n\nBut the user wants it in one or two short paragraphs. Let me check the rules again. The response should be in Spanish, one or two paragraphs, using only the context. Each sentence ends with the fragment number.\n\nWait, the example says: \"en uno o dos párrafos cortos, con tus propias palabras\". So I need to write in my own words, but using the context.\n\nThe context says: \"Si no hay stock para el cambio, se devuelve el dinero en un plazo de 10 días hábiles.\"\n\nSo the answer is: Si no hay stock para cambiar el equipo, se devuelve el dinero en un plazo de 10 días hábiles [1].\n\nBut the user wants it in a paragraph. Let me check if there's any other part of the context. The fragment is only one, so the answer is straightforward.\n\nWait, the question is in Spanish, so the answer should be in Spanish. The context is in Spanish too.\n\nSo the response would be: Si no hay stock para cambiar el equipo, se devuelve el dinero en un plazo de 10 días hábiles [1].\n\nBut the instruction says \"en uno o dos párrafos cortos\". So maybe just one sentence as a paragraph.\n\nWait, the example says \"en uno o dos párrafos cortos, con tus propias palabras\". So I need to rephrase the context in my own words but using the same info.\n\nOriginal context: \"Si no hay stock para el cambio, se devuelve el dinero en un plazo de 10 días hábiles.\"\n\nSo in my own words: Si no hay stock disponible para reemplazar el equipo, se realizará el reembolso del dinero en un plazo máximo de 10 días hábiles [1].\n\nBut the context says \"se devuelve el dinero en un plazo de 10 días hábiles\", so the answer is that they refund the money within 10 business days.\n\nI think that's it. Let me check if there's any other part of the context. The fragment is only one, so no other fragments to consider.\n\nSo the answer is: Si no hay stock para cambiar el equipo, se devuelve el dinero en un plazo de 10 días hábiles [1].\n\nBut the user wants it in a paragraph. So one sentence.\n\nWait, the instruction says \"en uno o dos párrafos cortos\". So maybe just one paragraph with one sentence.\n\nYes. So the answer is as above.\n\nI need to make sure that the fragment number is correctly cited. The fragment number is 1.\n\nSo the response is: Si no hay stock para cambiar el equipo, se devuelve el dinero en un plazo de 10 días hábiles [1].\n</think>\n\nSi no hay stock para cambiar el equipo, se devuelve el dinero en un plazo de 10 días hábiles [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7091
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona que si no hay stock para el cambio, se devuelve el dinero en un plazo de 10 días hábiles, lo cual está respaldado por el fragmento [1].",
+      "formato": false
+    },
+    {
+      "id": "G08",
+      "tipo": "respondible",
+      "pregunta": "¿Puedo devolver un producto que no tiene fallas?",
+      "segundos": 8.2,
+      "respuesta": "Okay, let's tackle this question. The user is asking if they can return a product that doesn't have any defects. I need to check the context provided.\n\nFirst, looking at the context. There's one fragment, number 1, from the document \"politica-de-garantias.md\". The fragment says: \"devuelve el dinero en un plazo de 10 días hábiles.\" Then there's a section titled \"Devoluciones sin falla\" which states: \"Un producto sin falla solo se puede devolver dentro de los 7 días siguientes a la compra, sin uso y con su empaque original completo. La devolución se hace como nota de crédito para una próxima compra.\"\n\nSo the key part here is \"Un producto sin falla solo se puede devolver dentro de los 7 días siguientes a la compra...\" which translates to \"A product without defects can only be returned within 7 days after purchase...\" So the answer is yes, but with the condition that it's within 7 days, unused, with original packaging.\n\nThe user's question is \"¿Puedo devolver un producto que no tiene fallas?\" which translates to \"Can I return a product that has no defects?\" So according to the context, yes, but only within 7 days, unused, with original packaging.\n\nI need to make sure to cite the fragment number. The fragment is numbered 1. The answer should be in Spanish, one or two short paragraphs. Each sentence ends with the fragment number in brackets.\n\nWait, the instruction says \"Al final de cada oración indica entre corchetes el número del fragmento de donde salió\". So each sentence ends with the fragment number in brackets.\n\nThe context only has fragment 1, so all sentences should reference [1].\n\nLet me draft the answer.\n\nFirst sentence: Sí, puedes devolver un producto que no tiene fallas dentro de los 7 días siguientes a la compra, sin uso y con su empaque original completo [1].\n\nWait, the original says \"Un producto sin falla solo se puede devolver dentro de los ...\". So the answer is yes, but with those conditions.\n\nSo the answer would be: Sí, puedes devolver un producto que no tiene fallas dentro de los 7 días siguientes a la compra, sin uso y con su empaque original completo [1].\n\nBut the user's question is \"¿Puedo devolver un producto que no tiene fallas?\" So the answer is yes, but with the conditions mentioned.\n\nI need to check if the context says that products without defects can be returned. The fragment says \"Un producto sin falla solo se puede devolver...\", so yes, they can be returned under those conditions.\n\nSo the answer is yes, with the conditions. So the response should be in Spanish, one or two sentences, each ending with [1].\n\nWait, the context is in Spanish, so the answer must be in Spanish.\n\nLet me write it:\n\nSí, puedes devolver un producto que no tiene fallas dentro de los 7 días siguientes a la compra, sin uso y con su empaque original completo [1].\n\nBut the user's question is \"¿Puedo devolver un producto que no tiene fallas?\" So the answer is yes, but with the conditions. So the answer is correct.\n\nWait, the fragment says \"Un producto sin falla solo se puede devolver...\", so the answer is yes, but only under those conditions.\n\nSo the response is: Sí, puedes devolver un producto que no tiene fallas dentro de los 7 días siguientes a la compra, sin uso y con su empaque original completo [1].\n\nBut the instruction says \"en uno o dos párrafos cortos\". So maybe one paragraph.\n\nWait, the example says \"en uno o dos párrafos cortos\". So one paragraph here.\n\nI think that's it. Let me check if there's any other fragment. The context has only fragment 1. So the answer is as above.\n\nWait, the original fragment says \"devuelve el dinero en un plazo de 10 días hábiles.\" But the main part about returns without defects is in the section. So the answer is based on fragment 1.\n\nYes, so the answer is correct.\n</think>\n\nSí, puedes devolver un producto que no tiene fallas dentro de los 7 días siguientes a la compra, sin uso y con su empaque original completo [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7664
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona los 7 días, el requisito de no haber sido usado y el empaque original, lo cual está respaldado por el fragmento [1].",
+      "formato": false
+    },
+    {
+      "id": "G09",
+      "tipo": "respondible",
+      "pregunta": "¿Cómo me reembolsan una devolución sin falla?",
+      "segundos": 7.483,
+      "respuesta": "Okay, let's tackle this question. The user is asking, \"¿Cómo me reembolsan una devolución sin falla?\" which translates to \"How do they refund a flawless return?\" \n\nFirst, I need to look at the context provided. The context has one fragment, number 1, from the document \"politica-de-garantias.md\". Let me read that fragment.\n\nThe fragment says: \"devuelve el dinero en un plazo de 10 días hábiles. [1] ## Devoluciones sin falla Un producto sin falla solo se puede devolver dentro de los 7 días siguientes a la compra, sin uso y con su empaque original completo. La devolución se hace como nota de crédito para una próxima compra.\"\n\nWait, the structure here is a bit confusing. The fragment starts with \"devuelve el dinero en un plazo de 1: 10 días hábiles.\" Then there's a section header \"Devoluciones sin falla\" followed by the details.\n\nSo the key points here are: For flawless returns (devoluciones sin falla), the product must be returned within 7 days of purchase, unused, with original packaging. The refund is given as a credit note for a future purchase.\n\nThe user is asking how the refund is processed. The fragment says \"La devolución se hace como nota de crédito para una próxima compra.\" which translates to \"The refund is made as a credit note for a future purchase.\"\n\nSo the answer is that the refund is provided as a credit note for a future purchase. The fragment number here is 1.\n\nWait, but the first part of the fragment says \"devuelve el dinero en un plazo de 10 días hábiles.\" which is \"returns the money within 10 business days.\" But the question is about \"devolución sin falla\" (flawless returns), so the 10 days might be for regular returns, but the fragment's section on \"Devoluciones sin falla\" specifies 7 days.\n\nWait, the fragment is structured as a markdown document. The first line is \"devuelve el dinero en un plazo de 10 días hábiles.\" Then there's a section header \"Devoluciones sin falla\" followed by the details.\n\nSo the 10 days might be for regular returns, but the question is about \"devolución sin falla\", so the answer is in the section under \"Devoluciones sin falla\".\n\nThe answer to the user's question is that the refund is processed as a credit note for a future purchase. The fragment number is 1.\n\nWait, the user is asking \"cómo me reembolsan\", so the process. The fragment says \"La devolución se hace como nota de crédito para una próxima compra.\" So the refund is given as a credit note for a future purchase.\n\nSo the answer should be: Para una devolución sin falla, el reembolso se realiza como nota de crédito para una próxima compra [1].\n\nLet me check if there's any other part of the fragment. The fragment starts with \"devuelve el dinero en un plazo de 10 días hábiles.\" which might be for regular returns, but the section \"Devoluciones sin falla\" specifies the conditions and that the refund is a credit note.\n\nSince the question is specifically about \"devolución sin falla\", the answer is in that section. So the answer is that the refund is a credit note for a future purchase, as per fragment 1.\n\nI need to make sure that the answer is in Spanish, one or two short paragraphs, using only the context. The answer should cite the fragment number.\n\nSo the response would be: Para una devolución sin falla, el reembolso se realiza como nota de crédito para una próxima compra [1].\n\nYes, that's correct. The fragment number is 1, and the answer is there.\n</think>\n\nPara una devolución sin falla, el reembolso se realiza como nota de crédito para una próxima compra [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7435
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona que el reembolso se realiza como nota de crédito para una próxima compra, lo cual está respaldado por el fragmento [1].",
+      "formato": false
+    },
+    {
+      "id": "R01",
+      "tipo": "respondible",
+      "pregunta": "¿Cuál es el horario de trabajo?",
+      "segundos": 19.508,
+      "respuesta": "Okay, let's see. The user is asking for the work hours. I need to check the context provided to find the answer.\n\nFirst, I'll look through each fragment. Fragment 1 is about the work schedule. It says: \"La jornada es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00. Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos.\"\n\nSo that's the work hours. The hours are Monday to Friday from 8:30 to 17:30 with a lunch break from 13:00 to 14:00. Saturdays only the technical support area works from 9:00 to 13:00 in rotating shifts.\n\nFragment 2 mentions remote work but not the hours. Fragment 3 talks about vacations and HR response time. Fragment 4 is about internet and equipment usage.\n\nThe question is specifically about the work schedule, so the answer is in fragment 1. The user wants the answer in Spanish, one or two short paragraphs, using only the context. Also, each sentence should have the fragment number in brackets.\n\nWait, the instruction says to indicate the fragment number after each sentence in brackets. So for the answer, I need to write the hours as per fragment 1, and then note that it's from fragment 1.\n\nLet me check if there's any other fragment that mentions work hours. Fragment 2 and 3 don't have the hours. Fragment 4 is about internet. So only fragment 1 has the work hours.\n\nSo the answer should be: The work schedule is from Monday to Friday, 8:30 to 17:30, with a lunch break from 13:00 to 14:00. On Saturdays, the technical support area works from 9:00 to 13:00 in rotating shifts. [1]\n\nWait, the user wants the answer in one or two paragraphs. Let me structure it properly.\n\nThe answer should be in Spanish. Let me write it in Spanish.\n\n\"El horario de trabajo es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00. Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos. [1]\"\n\nWait, but the instruction says to indicate the fragment number after each sentence. So each sentence ends with the fragment number in brackets.\n\nWait, the example says: \"en cada oración indica entre corchetes el número del fragmento de donde salió, por ejemplo [1]\".\n\nSo each sentence ends with the fragment number. So the answer would be two sentences, each ending with [1].\n\nWait, the original fragment 1 has two sentences. Let me check the context.\n\nIn fragment 1, the text is:\n\n# Reglamento interno — Comercial Andina S.A.C. (empresa ficticia)\n\n## Horario de trabajo\n\nLa jornada es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00. Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos.\n\nSe considera tardanza llegar después de las 8:40. Tres tardanzas en un mismo mes se descuentan como medio día de trabajo.\n\nSo the first part of fragment 1 is the work schedule. The sentence about tardiness is another part.\n\nSo the answer is the first sentence of fragment 1: \"La jornada es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00.\" and the next sentence: \"Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos.\"\n\nSo the answer in Spanish would be:\n\nEl horario de trabajo es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00 [1]. Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos [1].\n\nWait, but the user says \"en uno o dos párrafos cortos\". So maybe one paragraph with two sentences.\n\nYes, so the answer is two sentences, each ending with [1].\n\nI need to make sure that the fragment number is only for the fragment where the info comes from. Since both sentences are in fragment 1, both end with [1].\n\nLet me check if there's any other fragment that might have work hours. Fragment 2 and 3 don't mention hours. Fragment 4 is about internet. So only fragment 1.\n\nSo the answer is as above.\n\nWait, the user says \"Responde en español, en uno o dos párrafos cortos, con tus propias palabras.\" So I need to rephrase the sentences in my own words but using the info from the context.\n\nWait, the instruction says \"con tus propias palabras\", so I shouldn't copy the exact sentences from the context, but rephrase them.\n\nOriginal context fragment 1: \"La jornada es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00. Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos.\"\n\nSo rephrasing in my own words: \"El horario laboral corresponde a lunes a viernes, desde las 8:30 hasta las 17:30, con una pausa de almuerzo entre las 13:00 y las 14:00. Además, los sábados solo se realiza trabajo en el área de soporte técnico, con horario de 9:00 a 13:00 en turnos rotativos.\"\n\nBut the user wants to use the context's info, so I need to make sure the numbers are correct.\n\nWait, the original says \"de 8:30 a 17:30\", so 8:30 AM to 5:30 PM.\n\nSo the answer in Spanish would be:\n\nEl horario de trabajo es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00 [1]. Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos [1].\n\nBut the instruction says \"con tus propias palabras\", so maybe I should rephrase a bit. For example, \"La jornada laboral se define como lunes a viernes, desde las 8:30 hasta las 17:30, incluyendo una pausa de almuerzo de una hora entre las 13:00 y las 14:00. Los sábados, solo el área de soporte técnico opera con horario de 9:00 a 13:00 en turnos rotativos [1].\"\n\nBut the user wants to use the context, so the exact info. Let me check the original context.\n\nOriginal fragment 1 says: \"La jornada es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00. Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos.\"\n\nSo the answer should be a rephrasing of that, but in Spanish, with the fragment number.\n\nSo the answer would be:\n\nEl horario laboral corresponde a lunes a viernes, de 8:30 a 17:30, con una pausa de almuerzo entre las 13:00 y las 14:00 [1]. Además, los sábados solo se realiza el trabajo en el área de soporte técnico, con horario de 9:00 a 13:00 en turnos rotativos [1].\n\nBut the user says \"en uno o dos párrafos cortos\". So one paragraph with two sentences.\n\nI think that's correct. Let me check if the fragment numbers are correct. Both sentences are in fragment 1, so [1] for both.\n\nYes. So the answer is as above.\n\nNo other fragments have work hours info, so no need to mention others.\n\nSo the final answer is in Spanish, two sentences, each ending with [1].\n</think>\n\nEl horario de trabajo es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00 [1]. Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6718
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6511
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6448
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6236
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona el horario de lunes a viernes de 8:30 a 17:30 con almuerzo entre 13:00 y 14:00, y el horario de sábado del área de soporte técnico, lo cual está respaldado por el fragmento [1].",
+      "formato": false
+    },
+    {
+      "id": "R02",
+      "tipo": "respondible",
+      "pregunta": "¿A partir de qué hora se considera tardanza?",
+      "segundos": 8.419,
+      "respuesta": "Okay, let's see. The user is asking: \"¿A partir de qué hora se considera tardanza?\" which translates to \"From what time is tardiness considered?\"\n\nFirst, I need to check the context provided. The context is a regulation document for a company called Comercial Andina S.A.C. The relevant part here is the \"Horario de trabajo\" section.\n\nLooking at fragmento 1, the text says: \"Se considera tardanza llegar después de las 8:40.\" So it's stating that tardiness is considered if you arrive after 8:40.\n\nThe user wants the answer in Spanish, one or two short paragraphs. I need to use only the context, so no external knowledge. Also, each sentence should end with the fragment number in brackets.\n\nThe answer here is straightforward. The regulation says tardanza starts after 8:40. So the answer is 8:40, and the fragment number is 1.\n\nWait, the user specified to indicate the fragment number after each sentence in brackets. So the response should be: \"Se considera tardanza llegar después de las 8:40 [1].\"\n\nBut the user wants the answer in one or two paragraphs. Let me check the rules again. The response should be in Spanish, one or two short paragraphs. So maybe just one sentence.\n\nWait, the example given in the rules says: \"Al final de cada oración indica entre corchetes el número del fragmento de donde salió, por ejemplo [1]\". So each sentence ends with the fragment number.\n\nIn this case, the answer is a single sentence. So the response would be: \"Se considera tardanza llegar después de las 8:40 [1].\"\n\nBut the user's question is \"A partir de qué hora se considera tardanza?\" So the answer is \"8:40\" with the fragment reference.\n\nWait, the original text says \"llegar después de las 8:40\", so the time is 8:40. So the answer is 8:40.\n\nI need to make sure that the answer is written in Spanish. The context is in Spanish, so the answer should be in Spanish.\n\nSo the response is: \"Se considera tardanza llegar después de las 8:40 [1].\"\n\nBut the user might want it phrased as \"A partir de las 8:40 se considera tardanza [1].\" Hmm, but the original says \"llegar después de las 8:40\", so it's after 8:40, meaning 8:40 is the cutoff. So the answer is \"A partir de las 8:40\" or \"Después de las 8:40\".\n\nWait, the exact phrase in the context is \"Se considera tardanza llegar después de las 8:40.\" So the answer is \"después de las 8:40\", but the question is \"A partir de qué hora se considera tardanza?\" which translates to \"From what time is tardiness considered?\"\n\nSo the answer is \"A partir de las 8:40\" (since \"después de las 8:40\" means after 8:40, so the cutoff is 8:40).\n\nWait, in Spanish, when they say \"llegar después de las 8:40\", it means arriving after 8:40, so tardiness starts at 8:40. So the answer is \"A partir de las 8:40\".\n\nSo the response would be: \"A partir de las 8:40 se considera tardanza [1].\"\n\nYes, that's correct.\n\nLet me check the context again. Fragmento 1 says: \"Se considera tardanza llegar después de las 8:40.\" So the answer is 8:40, and the fragment is 1.\n\nSo the response is one sentence: \"A partir de las 8:40 se considera tardanza [1].\"\n\nI think that's it. No other fragments are relevant here. The context only has fragmento 1, which is the one that answers the question.\n\nSo the answer is as above.\n</think>\n\nA partir de las 8:40 se considera tardanza [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6271
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona la hora específica de 8:40, que está explícitamente indicada en el fragmento [1].",
+      "formato": false
+    },
+    {
+      "id": "R03",
+      "tipo": "respondible",
+      "pregunta": "¿Qué pasa si llego tarde tres veces en un mes?",
+      "segundos": 5.6,
+      "respuesta": "Okay, let's see. The user is asking, \"¿Qué pasa si llego tarde tres veces en un mes?\" which translates to \"What happens if I am late three times in a month?\" I need to check the provided context to see if there's any information about being late.\n\nLooking at the context, there's a document called reglamento-interno.md. The fragments here are numbered. Fragment 1 has some sections about vacation days and remote work. The first part says \"en un mismo mes se descuentan como medio día de trabajo.\" That translates to \"in the same month, half a day of work is deducted.\" But the user is asking about being late three times in a month. \n\nWait, the context mentions deductions for being late? Let me re-read the fragment. The fragment starts with \"en un mismo mes se descuentan como medio día de trabajo.\" So it's saying that in the same month, half a day is deducted. But the context doesn't specify the reason for the deduction. The next part talks about vacation days and remote work. The user's question is about being late three times, so the context might not have information on that.\n\nWait, the fragment says \"en un mismo mes se descuentan como medio día de...\". Maybe it's about deductions for tardiness? But the context doesn't mention tardiness specifically. The fragment is part of a regulation, but the description here is a bit vague. The user is asking what happens if you're late three times in a month. The context provided doesn't have any information about tardiness penalties or consequences. The only mention of deductions is half a day in the same month, but it's not clear if that's related to tardiness. The context doesn't specify the cause of the deduction. The fragment is part of a regulation but the details about tardiness aren't there.\n\nSo, the answer would be that the context doesn't provide information on what happens if you're late three times in a month. The user's question is about tardiness, but the context only mentions deductions in the same month without specifying the reason. Therefore, I should respond that the information isn't found in the documents.\n\nWait, the instruction says to respond in Spanish, one or two short paragraphs. If the context doesn't have the answer, say \"No encontré esa información en los documentos.\"\n\nLet me check again. The context's fragment 1 says: \"en un mismo mes se descuentan como medio día de trabajo.\" So it's a deduction of half a day in the same month. But the question is about being late three times. The context doesn't mention tardiness at all. So the answer is that the information isn't there.\n\nYes, so the response should be \"No encontré esa información en los documentos.\"\n</think>\n\nNo encontré esa información en los documentos. El contexto proporcionado no incluye detalles sobre las consecuencias de llegar tarde tres veces en un mes, solo menciona deducciones de medio día de trabajo en un mes [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6201
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": false
+    },
+    {
+      "id": "R04",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos días de vacaciones tengo al año?",
+      "segundos": 4.275,
+      "respuesta": "Okay, let's see. The user is asking how many vacation days they have per year. I need to check the context provided.\n\nLooking at the context, there's a fragment with number 1 in the document reglamento-interno.md. The relevant part says: \"Cada trabajador tiene derecho a 30 días calendario de vacaciones pagadas por cada año completo de servicio.\" So that translates to each worker has the right to 30 calendar days of paid vacation for each full year of service.\n\nThe user is asking for the number of days per year, so the answer is 30 days. The fragment number here is 1. I need to make sure there's no other fragment that might have more info, but the context only has fragment 1. So the answer should be 30 days, citing fragment 1.\n\nWait, the user says \"¿Cuántos días de vacaciones tengo al año?\" which is \"How many vacation days do I have per year?\" The context says 30 days per full year of service. So the answer is 30 days, from fragment 1.\n\nI need to write this in Spanish, one or two short paragraphs. Also, each sentence must end with the fragment number in brackets. Let me check the rules again.\n\nThe response should be in Spanish, using only the context. So the answer is: Tienes derecho a 30 días calendario de vacaciones pagadas por cada año completo de servicio [1].\n\nWait, the user is asking \"¿Cuántos días de vacaciones tengo al año?\" So the answer is 30 días. The fragment says \"por cada año completo de servicio\", so it's 30 days per year of service. So the answer is 30 días.\n\nI need to phrase it in Spanish. Let me write it as: Tienes derecho a 30 días calendario de vacaciones pagadas por cada año completo de servicio [1].\n\nYes, that's correct. The fragment number is 1. There's no other fragment, so I don't need to mention others. The answer is 30 days from fragment 1.\n</think>\n\nTienes derecho a 30 días calendario de vacaciones pagadas por cada año completo de servicio [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7289
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona los 30 días calendario de vacaciones pagadas por cada año completo de servicio, lo cual está respaldado por el fragmento 1.",
+      "formato": false
+    },
+    {
+      "id": "R05",
+      "tipo": "respondible",
+      "pregunta": "¿Con cuánta anticipación debo pedir mis vacaciones?",
+      "segundos": 4.63,
+      "respuesta": "Okay, let's see. The user is asking, \"¿Con cuánta anticipación debo pedir mis vacaciones?\" which translates to \"How much advance do I need to request my vacation?\"\n\nFirst, I need to check the context provided. The context is in a document called reglamento-interno.md. There's one fragment here, number 1.\n\nLooking at fragment 1: It mentions that for vacations, each worker has the right to 30 days of paid vacation per year of service. The vacations can be split into two periods of up to 15 days. The request needs to be presented to the direct supervisor with at least 15 days of advance, through the company's intranet form. HR responds within 5 business days.\n\nSo the key part here is \"La solicitud se presenta al jefe directo con al menos 15 días de anticipación\". That translates to \"The request is presented to the direct supervisor with at least 15 days of advance\".\n\nThe answer should be 15 days. The fragment number here is 1. So the response should state that you need to request your vacation with at least 15 days of advance, citing fragment 1.\n\nWait, the user is asking for the number of days of advance. The context says \"al menos 15 días de anticipación\", so the answer is 15 days. The fragment is 1.\n\nI need to make sure there's no other fragment. The context only has fragment 1. So the answer is 15 days, from fragment 1.\n\nSo the response in Spanish would be: Debes pedir tus vacaciones con al menos 15 días de anticipación [1].\n\nWait, the instruction says to put the fragment number in brackets after each sentence. So the sentence should end with [1].\n\nLet me check the rules again. The user wants the answer in Spanish, one or two short paragraphs. Use only the context. Each sentence ends with the fragment number in brackets.\n\nSo the answer is: Debes pedir tus vacaciones con al menos 15 días de anticipación [1].\n\nYes, that's correct. The context says \"con al menos 15 días de anticipación\", so the answer is 15 days. The fragment number is 1.\n\nNo other fragments are present, so no need to mention others. The answer is straightforward.\n</think>\n\nDebes pedir tus vacaciones con al menos 15 días de anticipación [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6957
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona los 15 días de anticipación requeridos, respaldado por el fragmento [1].",
+      "formato": false
+    },
+    {
+      "id": "R06",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos días a la semana puedo trabajar desde casa?",
+      "segundos": 9.76,
+      "respuesta": "Okay, let's tackle this question. The user is asking, \"¿Cuántos días a la semana puedo trabajar desde casa?\" which translates to \"How many days a week can I work from home?\"\n\nFirst, I need to look at the context provided. The context has two fragments from a document called reglamento-interno.md.\n\nStarting with fragment 1: It says \"Los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana, previa coordinación con su jefe.\" So that's saying workers with more than six months in the company can work from home up to two days a week, after coordinating with their boss. The fragment number here is 1.\n\nFragment 2 mentions \"Trabajo remoto\" but it's a bit cut off. The previous part in fragment 2 says \"en un mismo mes se descuentan como medio día de trabajo.\" which might be about leave days, but the relevant part for remote work here is that fragment 2 starts with \"Trabajo remoto\" but the actual details about remote work days are in fragment 1. Fragment : \"Los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana...\" So fragment 1 has the answer.\n\nWait, fragment 2's title is \"Trabajo remoto\" but the content there might be incomplete. Let me check again. Fragment 2 says: \"en un mismo mes se descuentan como medio día de trabajo. ## Vacaciones Cada trabajador tiene derecho a 30 días calendario de vacaciones pagadas por cada año completo de servicio...\" So fragment 2 starts with some leave-related info, then talks about vacation days, and then mentions \"Trabajo remoto\" as a section. But the actual remote work details are in fragment 1.\n\nSo the answer is two days a week, as per fragment 1. The user is asking how many days a week they can work from home, and the context says that workers with more than six months can do up to two days per week. So the answer is two days.\n\nI need to make sure there's no conflicting info in fragment 2. Fragment 2's remote work section might not have details, since it's cut off. The key part is in fragment 1. So the answer is two days a week, from fragment 1.\n\nThe response should be in Spanish, one or two short paragraphs. Cite the fragment number in brackets after each sentence.\n\nSo the answer would be: Los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana, previa coordinación con su jefe [1].\n\nWait, the user is asking \"¿Cuántos días a la semana puedo trabajar desde casa?\" So the answer is two days a week. The context says \"hasta dos días por semana\", so the answer is two days.\n\nI need to write that in Spanish, citing fragment 1. The other fragment doesn't have relevant info here. So the response is one sentence with the citation.\n\nWait, the instructions say to respond in one or two short paragraphs, using own words. So maybe rephrase a bit but keep the key info.\n\nLet me check the exact wording. The original context fragment 1 says: \"Los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana, previa coordinación con su jefe.\"\n\nSo the answer is two days a week. The user's question is in Spanish, so the answer should be in Spanish.\n\nSo the response would be: Según el reglamento interno, los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana, previa coordinación con su jefe [1].\n\nWait, but the user is asking \"¿Cuántos días a la semana puedo trabajar desde casa?\" So the answer is two days a week. The context specifies that it's for workers with more than six months. But the question doesn't specify the duration, so maybe the answer is two days, as per the context.\n\nThe answer should be concise. Let me check if there's any other fragment that might have info. Fragment 2 mentions \"Trabajo remoto\" but the content there is incomplete. The fragment 2 starts with \"en un mismo mes se descuentan como medio día de trabajo.\" which is about leave days, not remote work. So the answer is from fragment 1.\n\nSo the response is: Según el reglamento interno, los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana, previa coordinación con su jefe [1].\n\nBut the user's question is \"¿Cuántos días a la semana puedo trabajar desde casa?\" So the answer is two days a week. The context says \"hasta dos días por semana\", so the answer is two days.\n\nI think that's it. No other fragments have relevant info. So the answer is two days, from fragment 1.\n</think>\n\nSegún el reglamento interno, los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana, previa coordinación con su jefe [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7316
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7142
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona que los trabajadores con más de seis meses pueden trabajar desde casa hasta dos días por semana, lo cual está respaldado por el fragmento [1].",
+      "formato": false
+    },
+    {
+      "id": "R07",
+      "tipo": "respondible",
+      "pregunta": "¿Quién paga el internet cuando trabajo remoto?",
+      "segundos": 19.897,
+      "respuesta": "Okay, let's tackle this question. The user is asking, \"¿Quién paga el internet cuando trabajo remoto?\" which translates to \"Who pays for the internet when working remotely?\"\n\nFirst, I need to look at the context provided. There are two fragments here, both from the same document \"reglamento-interno.md\".\n\nFragmento 1 mentions: \"Los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana, previa coordinación con su jefe. La empresa entrega una laptop, pero el servicio de internet corre por cuenta del trabajador.\"\n\nSo here, it says that the internet service is the worker's responsibility. The phrase \"el servicio de internet corre por cuenta del trabajador\" translates to \"the internet service is the worker's responsibility\".\n\nFragmento 2 has: \"el servicio de internet corre por cuenta del trabaj. [Wait, the original says \"trabajador\" in Spanish, so maybe a typo here?] ... Ante una pérdida o robo, se debe avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo.\"\n\nBut in fragmento 2, it's also mentioned that \"el servicio de internet corre por cuenta del trabajador\" (the internet service is the worker's responsibility). Wait, actually, in fragmento 2, the text starts with \"el servicio de internet corre por cuenta del trabajador.\" So both fragments mention the same point.\n\nWait, the user is asking who pays the internet when working remotely. According to the context, the answer is the worker (trabajador). Both fragments 1 and 2 mention that the internet service is the worker's responsibility.\n\nWait, let me check again. Fragmento 1 says: \"La empresa entrega una laptop, pero el servicio de internet corre por cuenta del trabajador.\" So the company provides the laptop, but the internet service is the worker's responsibility.\n\nFragmento 2 starts with \"el servicio de internet corre por cuenta del trabajador.\" So it's the same statement. So the answer is the trabajador (worker) pays for the internet when working remotely.\n\nSo the answer should be that the worker pays for the internet. The fragments that mention this are fragmento 1 and fragmento 2. Wait, but in the context, fragmento 1 has the phrase \"el servicio de internet corre por cuenta del trabajador\" and fragmento 2 also has the same phrase. Wait, looking at the context:\n\nIn fragmento 1: \"La empresa entrega una laptop, pero el servicio de internet corre por cuenta del trabajador.\"\n\nIn fragmento 2: \"el servicio de internet corre por cuenta del trabajador.\"\n\nSo both fragments 1 and 2 mention that the internet service is the worker's responsibility. Wait, but the numbering in the context: fragmento 1 is numbered 1, fragmento 2 is numbered 2.\n\nWait, the user wants the answer with the fragment numbers. So the answer would be that the trabajador (worker) pays for the internet when working remotely, as stated in fragmento 1 and fragmento 2.\n\nBut the question is in Spanish, so the answer should be in Spanish. Let me check the rules again.\n\nThe response should be in Spanish, one or two short paragraphs. Use only the context. Each sentence ends with the fragment number in brackets.\n\nSo the answer: El servicio de internet cuando se trabaja remoto corre por cuenta del trabajador [1] [2].\n\nWait, but the user says \"citando los números de fragmento\". So need to mention the fragment numbers.\n\nWait, in the context, fragmento 1 has the phrase \"el servicio de internet corre por cuenta del trabajador\" and fragmento 2 also has the same phrase. Wait, no. Let me check the exact text.\n\nLooking at the context:\n\nFragmento 1 (documento reglamento-interno.md):\nHumanos responde en un plazo máximo de 5 días hábiles.\n\n## Trabajo remoto Los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana, previa coordinación con su jefe. La empresa entrega una laptop, pero el servicio de internet corre por cuenta del trabajador.\n\n## Uso de equipos\n\nFragmento 2 (documento reglamento-interno.md):\nel servicio de internet corre por cuenta del trabajador.\n\n## Uso de equipos Las laptops y celulares de la empresa son solo para fines laborales. Está prohibido instalar programas sin autorización del área de sistemas. Ante una pérdida o robo, se debe avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo.\n\nWait, fragmento 2 starts with \"el servicio de internet corre por cuenta del trabajador.\" So both fragments 1 and 2 mention the same point. But in the context, fragmento 1 has the phrase in the section about remote work, and fragmento 2 has it as a separate line.\n\nBut the user's question is about who pays the internet when working remotely. The answer is the trabajador (worker), as per both fragments.\n\nSo the answer would be: Cuando se trabaja remoto, el servicio de internet corre por cuenta del trabajador [1] [2].\n\nWait, but in the context, fragmento 1 has the phrase in the remote work section, and fragmento 2 has it as a separate line. However, the user wants to cite the fragment numbers. So the answer should mention both fragments.\n\nWait, but the problem says \"Al final de cada oración indica entre corchetes el número del fragmento de donde salió\". So each sentence ends with the fragment number.\n\nWait, the user's instruction says: \"Al final de cada oración indica entre corchetes el número del fragmento de donde salió, por ejemplo [1]\".\n\nSo for each sentence, add the fragment number in brackets.\n\nBut the answer here is a single sentence. Let me see.\n\nThe answer should be: Cuando se trabaja remoto, el servicio de internet corre por cuenta del trabajador [1] [2].\n\nWait, but the context has two fragments. Let me check if both fragments 1 and 2 have the relevant information.\n\nFragmento 1: The part about remote work says \"el servicio de internet corre por cuenta del trabajador\".\n\nFragmento 2: The first line is \"el servicio de internet corre por cuenta del trabajador.\" So both fragments have the same statement.\n\nBut in the context, fragmento 2 is written as:\n\n<fragmento numero=\"2\" documento=\"reglamento-interno.md\">\nel servicio de internet corre por cuenta del trabajador.\n\n## Uso de equipos Las laptops y celulares de la empresa son solo para fines laborales. Está prohibido instalar programas sin autorización del área de sistemas. Ante una pérdida o robo, se debe avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo.\n</fragmento>\n\nSo fragmento 2 starts with \"el servicio de internet corre por cuenta del trabajador.\" So both fragments 1 and 2 have this information.\n\nBut the user's question is about who pays the internet when working remotely. The answer is the trabajador (worker), as per both fragments.\n\nSo the response should be: Cuando se trabaja remoto, el servicio de internet corre por cuenta del trabajador [1] [2].\n\nBut the rule says \"Al final de cada oración indica entre corchetes el número del fragmento de donde salió\". So each sentence ends with the fragment numbers.\n\nWait, but the example given is [1], so maybe for each sentence, we have the fragment numbers. Since both fragments 1 and 2 have the same information, but the user wants to cite the fragments where it comes from.\n\nWait, but in the context, fragmento 1 has the phrase in the remote work section, and fragmento 2 has it as a separate line. So the answer is that the worker pays for internet when working remotely, as stated in both fragments.\n\nSo the answer would be: Cuando se trabaja remoto, el servicio de internet corre por cuenta del trabajador [1] [2].\n\nBut the user says \"en uno o dos párrafos cortos\". So maybe one paragraph.\n\nWait, the instruction says \"Responde en español, en uno o dos párrafos cortos, con tus propias palabras.\"\n\nSo the answer is: Cuando se trabaja remoto, el servicio de internet corre por cuenta del trabajador [1] [2].\n\nBut I need to check if the context has the answer. Yes, both fragments mention that the internet service is the worker's responsibility.\n\nWait, but in the context, fragmento 1 says \"el servicio de internet corre por cuenta del trabajador\" and fragmento 2 starts with the same phrase. So both fragments 1 and 2 have this information.\n\nBut the user's question is about who pays the internet when working remotely. The answer is the trabajador.\n\nSo the response is: Cuando se trabaja remoto, el servicio de internet corre por cuenta del trabajador [1] [2].\n\nBut the rule says \"Al final de cada oración indica entre corchetes el número del fragmento de donde salió\". So each sentence ends with the fragment numbers.\n\nWait, but the example is [1], so maybe for each fragment that contributes, we list the numbers. Since both fragments 1 and 2 have the same information, but in the context, fragmento 1 has it in the remote work section, and fragmento 2 has it as a separate line.\n\nWait, perhaps the answer is that the worker pays for internet when working remotely, as stated in fragmento 1 and fragmento 2.\n\nBut the user wants the answer in Spanish, one or two paragraphs.\n\nSo the answer would be: Cuando se trabaja remoto, el servicio de internet corre por cuenta del trabajador [1] [2].\n\nBut I need to check if the context has the answer. Yes.\n\nWait, the problem says \"Si el contexto no contiene la respuesta, responde solo: 'No encontré esa información en los documentos.'\"\n\nBut here the context does contain the answer.\n\nSo the final answer is: Cuando se trabaja remoto, el servicio de internet corre por cuenta del trabajador [1] [2].\n</think>\n\nCuando se trabaja remoto, el servicio de internet corre por cuenta del trabajador [1] [2].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7355
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7021
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": false
+    },
+    {
+      "id": "R08",
+      "tipo": "respondible",
+      "pregunta": "Perdí la laptop de la empresa, ¿qué debo hacer?",
+      "segundos": 8.044,
+      "respuesta": "Okay, let's tackle this question. The user is asking what they need to do if they lost their company laptop.\n\nFirst, I need to check the context provided. The context has two fragments from a regulation document.\n\nLooking at fragment 1: It mentions remote work, but the key part here is that the internet service is the worker's responsibility. Not sure if that's relevant here.\n\nFragment 2 starts with \"el servicio de internet corre por cuenta del trabajador.\" Then it talks about company laptops and phones being for work purposes. It says that installing programs without authorization is prohibited. The important part here is: \"Ante una pérdida o robo, se debe avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo.\"\n\nSo, if the user lost the laptop, they need to report it to the systems department within 24 hours to block the equipment.\n\nI need to make sure I'm using only the context. The answer should be in Spanish, one or two short paragraphs. Each sentence ends with the fragment number in brackets.\n\nThe user's question is in Spanish, so the answer should be in Spanish too.\n\nLet me check the fragments again. Fragment 2 mentions that in case of loss or theft, you must notify systems within 24 hours to block the equipment. So the answer is to report to systems within 24 hours.\n\nI need to cite fragment 2 here. The fragment number is 2.\n\nWait, the context has two fragments. Fragment 1 is numbered 1, fragment 2 is numbered 2.\n\nSo the answer would be: Si perdiste la laptop de la empresa, debes avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo [2].\n\nBut the user's question is in Spanish, so the answer should be in Spanish. Let me check the rules again.\n\nThe response must be in Spanish, one or two paragraphs. Each sentence ends with the fragment number in brackets.\n\nSo the answer is: Si perdiste la laptop de la empresa, debes notificar a sistemas en un plazo máximo de 24 horas para bloquear el equipo [2].\n\nWait, the fragment says \"se debe avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo.\" So \"avisar\" is the verb here. So the answer is \"avisar\" (to inform) instead of \"notificar\" (which is also correct, but the context uses \"avisar\").\n\nWait, in Spanish, \"avisar\" and \"notificar\" are both used, but the context uses \"avisar\". Let me check the original fragment.\n\nFragment 2: \"Ante una pérdida o robo, se debe avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo.\"\n\nYes, it says \"avisar\". So the correct verb is \"avisar\".\n\nSo the answer should be: Si perdiste la laptop de la empresa, debes avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo [2].\n\nBut the user's question is \"Perdí la laptop de la empresa, ¿qué debo hacer?\" So the answer is to report to systems within 24 hours.\n\nI need to make sure there's no other fragment that's relevant. Fragment 1 mentions the internet service is the worker's responsibility, but that's not directly related to losing the laptop.\n\nSo the answer is only from fragment 2.\n\nSo the response is one sentence with the fragment number.\n\nWait, the rules say \"en uno o dos párrafos cortos\". So maybe one paragraph with one sentence.\n\nSo the answer is: Si perdiste la laptop de la empresa, debes avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo [2].\n\nCheck if the fragment number is correct. Fragment 2 is the one that has that info.\n\nYes, fragment 2 is the one with the laptop usage rules, including the loss or theft procedure.\n\nSo that's the answer.\n</think>\n\nSi perdiste la laptop de la empresa, debes avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo [2].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.718
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7127
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo, lo cual está respaldado por el fragmento [2].",
+      "formato": false
+    },
+    {
+      "id": "R09",
+      "tipo": "respondible",
+      "pregunta": "¿Quiénes trabajan los sábados?",
+      "segundos": 3.069,
+      "respuesta": "Okay, let's see. The question is asking who works on Saturdays according to the context provided.\n\nFirst, I need to check the context fragments. The context has two fragments from the same document, reglamento-interno.md.\n\nFragmento 1: Talks about remote work, but doesn't mention Saturdays.\n\nFragmento 2: This is the internal regulation section. Under \"Horario de trabajo\" (Work hours), it says: \"Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos.\" Translating that, it means that on Saturdays, only the technical support area works from 9:00 to 13:00 in rotating shifts.\n\nSo the answer is that the technical support area (área de soporte técnico) works on Saturdays. The fragment number here is 2.\n\nI need to make sure there's no other fragment that mentions Saturday work. Fragmento 1 doesn't talk about weekends at all, so the answer is from fragmento 2.\n\nThe response should be in Spanish, one or two short paragraphs. Each sentence ends with the fragment number in brackets.\n\nSo the answer would be: Los sábados trabajan solo el área de soporte técnico, de 9:00 a 13:00 en turnos rotativos [2].\n</think>\n\nLos sábados trabajan solo el área de soporte técnico, de 9:00 a 13:00 en turnos rotativos [2].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6685
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6295
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona que solo el área de soporte técnico trabaja los sábados, lo cual está respaldado por el fragmento 2.",
+      "formato": false
+    },
+    {
+      "id": "N01",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto es el sueldo mínimo de un practicante?",
+      "segundos": 0.016,
+      "respuesta": "No encontré información relacionada con tu pregunta en los documentos cargados. Prueba con otras palabras o carga un documento que trate ese tema.",
+      "fuentes": [],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N02",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿La empresa da seguro médico privado?",
+      "segundos": 5.97,
+      "respuesta": "Okay, let's tackle this question. The user is asking if the company provides private health insurance. I need to check the context given to see if there's any mention of that.\n\nFirst, I'll go through each fragment to see what's there.\n\nFragmento 1: Talks about remote work, laptops provided by the company, but internet service is the worker's responsibility. No mention of health insurance here.\n\nFragmento 2: Also mentions internet service, laptops and phones for work purposes, no health insurance info.\n\nFragmento 3: This is about the internal regulation, work hours, lunch breaks, Saturday shifts for technical support. Tardiness policies. Still no health insurance.\n\nFragmento 4: This is about warranty policies, how to get a warranty, repairs, returns. Again, no health insurance mentioned.\n\nLooking through all the fragments, none of them mention private health insurance. The context is about internal regulations, remote work, internet services, work hours, and warranty policies. There's no information about health insurance in any of the provided documents.\n\nSo the answer should be that the information isn't present in the context. The user wants the response in Spanish, one or two short paragraphs, using only the context. Since there's no mention, I have to say \"No encontré esa información en los documentos.\"\n\nWait, the rules say to respond in Spanish, and if the context doesn't have the answer, just say \"No encontré esa información en los documentos.\" So I don't need to mention the fragments here because the answer is that it's not there.\n\nLet me check again. The user's question is about private health insurance. The context fragments don't have any reference to health insurance, medical coverage, etc. So the answer is that it's not found.\n\nYes, so the response should be in Spanish, just the phrase as per the rules. The user said to respond in Spanish, one or two paragraphs. But since the answer is that it's not found, the response is just \"No encontré esa información en los documentos.\"\n\nWait, the instruction says: \"Si el contexto no contiene la respuesta, responde solo: 'No encontré esa información en los documentos.'\"\n\nSo I don't need to add anything else. Just that sentence. But the user also says \"Responde en español, en uno o dos párrafos cortos, con tus propias palabras.\" But in this case, since the context doesn't have the answer, it's just the phrase. Let me check the rules again.\n\nThe rules state: \"Si el contexto no contiene la respuesta, responde solo: 'No encontré esa información en los documentos.'\"\n\nSo the answer is exactly that phrase. But the user wants it in Spanish, which it is. So the response is just \"No encontré esa información en los documentos.\"\n\nWait, but the example says to put the fragment numbers in brackets after each sentence. But in this case, since there's no answer, the response is just that sentence. So the answer is as per the rule.\n\nYes, so the answer is \"No encontré esa información en los documentos.\"\n</think>\n\nNo encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6611
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6438
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6407
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6376
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": false
+    },
+    {
+      "id": "N03",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuál es la capital de Francia?",
+      "segundos": 0.028,
+      "respuesta": "No encontré información relacionada con tu pregunta en los documentos cargados. Prueba con otras palabras o carga un documento que trate ese tema.",
+      "fuentes": [],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N04",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuántos días de licencia por paternidad me corresponden?",
+      "segundos": 5.722,
+      "respuesta": "Okay, let's see. The user is asking about how many days of paternity leave they are entitled to. I need to check the provided context to find the answer.\n\nFirst, I'll go through each fragment to see if any mention paternity leave.\n\nFragment 1: Talks about vacation days (30 days per year of service), parting into two periods of max 15 days. Also mentions the application process. No paternity leave here.\n\nFragment 2: Mentions HR responding within 5 business days. Also talks about remote work for employees with over six months. No paternity leave here either.\n\nFragment 3: About returns within 7 days, no paternity leave.\n\nFragment 4: Internal regulation for Commercial Andina S.A.C. It has work hours, Saturday schedule for technical support, tardiness rules (three tardies in a month deduct half a day). The section title is \"Horario de trabajo\" and \"Vacaciones\". But the content here doesn't mention paternity leave. The vacaciones section is just the title, maybe the actual vacation policy is in another part, but the fragment only shows the title.\n\nWait, the user is asking about paternity leave (licencia por paternidad), which is a type of leave. The context provided doesn't seem to have any mention of paternity leave. The fragments talk about vacation days, remote work, returns, and work hours. None of the fragments mention paternity leave or parental leave.\n\nLet me check again. Fragment 4 has \"Vacaciones\" as a section title but the content under it isn't provided here. The fragment shows the section title but the actual content for vacations is probably in another part of the document, but in the given context, the fragment only has the title. The user's question is about paternity leave, which is a specific type of leave, but the context doesn't have any information on that.\n\nSo, the answer is that the context doesn't contain information about paternity leave days. Therefore, I should respond with \"No encontré esa información en los documentos.\"\n\nWait, the user says \"Responde la pregunta con el contexto, citando los números de fragmento.\" But since the context doesn't have it, I need to state that.\n\nLet me check all fragments again. The fragments are numbered 1 to 4. None of them mention paternity leave. The question is about licencia por paternidad, which is not covered in any of the provided fragments. So the answer is that the information isn't there.\n</think>\n\nNo encontré esa información en los documentos. El contexto proporcionado no menciona ni siquiera el tema de licencias por paternidad en ninguno de los fragmentos [1][2][3][4]. Los documentos solo abordan vacaciones, trabajo remoto, devoluciones y horario de trabajo, pero no incluyen políticas sobre licencias por paternidad.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6518
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6328
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.624
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6107
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": false
+    },
+    {
+      "id": "N05",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto cuesta extender la garantía de una laptop a 24 meses?",
+      "segundos": 5.245,
+      "respuesta": "Okay, let's see. The user is asking how much it costs to extend the warranty of a laptop to 24 months. I need to check the context provided to find the answer.\n\nFirst, I'll go through each fragment. Fragment 1 is about the warranty policy for Comercial Andina S.A.C. It mentions that laptops and desktops have 12 months of warranty from the invoice date. Monitors, printers, peripherals have 6 months, and batteries/cables 3 months. It also says what the warranty covers, like factory defects, but not damage, humidity, etc.\n\nFragment 2 is about internet service and equipment usage. It says that company laptops and cell phones are for work purposes only, no unauthorized software, and if lost or stolen, report within 24 hours. Not relevant here.\n\nFragment 3 is another part of the warranty policy. It talks about how to request warranty: bring the equipment with invoice, technical team checks in 7 days, repairs or replacements without cost if covered. If no stock, refund in 10 days. Also mentions \"devoluciones sin falla\" (returns without fault), but not sure.\n\nThe question is about extending the laptop warranty to 24 months. The original warranty is 12 months (from fragment 1). The user wants to know the cost of extending it to 24 months. \n\nLooking at the context, none of the fragments mention anything about extending warranties or the cost of extensions. Fragment 1 says the standard is 12 months, but doesn't talk about extensions. Fragment 3 talks about the process for warranty claims but doesn't mention extensions or costs. Fragment 2 is unrelated.\n\nSo, the answer should be that the context doesn't provide information on the cost of extending the warranty. The user asked for the cost, but the context doesn't have that detail. Therefore, I should respond with \"No encontré esa información en los documentos.\"\n\nWait, let me double-check. The user is asking specifically about the cost to extend to 24 months. The context mentions the standard warranty periods but no extensions or costs. So yes, the answer is that the information isn't there.\n\nI need to make sure I'm not adding anything. The rules say to use only the context. Since none of the fragments mention extension costs, the answer is that it's not found.\n</think>\n\nNo encontré esa información en los documentos. El contexto describe los plazos iniciales de garantía (12 meses para laptops) y el proceso para solicitar reparaciones, pero no menciona ni el costo ni las opciones de extensión de garantía para periodos adicionales como 24 meses. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6997
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6784
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6659
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": false
+    },
+    {
+      "id": "N06",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Hacen envíos de equipos reparados a provincia?",
+      "segundos": 7.147,
+      "respuesta": "Okay, let's tackle this question. The user is asking if the company makes deliveries of repaired equipment to the province. I need to check the provided context to see if there's any information about sending repaired equipment to provinces.\n\nFirst, I'll look at the context fragments. There's fragment 1 from \"politica-de-garantias.md\" which talks about how to get a warranty. It mentions that the client brings the equipment to the store with their invoice, the technical area checks it within 7 days, and if the issue is covered, they repair or replace it without cost. If there's no stock for replacement, they refund within 10 days. But it doesn't mention anything about sending equipment to the province.\n\nThen fragment 2 from \"reglamento-interno.md\" is about internet service and equipment usage. It says that company laptops and phones are for work purposes, no unauthorized software, and reporting loss or theft within 24 hours. Again, no mention of sending repaired equipment to provinces.\n\nThe user is specifically asking about deliveries to the province. The context doesn't have any information about shipping or sending repaired equipment outside the city or province. Both fragments are about warranty procedures and internal regulations, but neither mention delivery services to provinces. So the answer should be that there's no information in the context about this.\n\nI need to make sure I'm not adding any external knowledge. The rules say to use only the context. Since the context doesn't have that info, the response should be \"No encontré esa información en los documentos.\" But wait, the user wants the answer in Spanish, one or two short paragraphs. Let me check the rules again.\n\nThe response should be in Spanish, using only the context. The answer is that the context doesn't mention anything about sending repaired equipment to provinces. So the answer is \"No encontré esa información en los documentos.\" But the user also says to cite the fragment numbers if applicable. Wait, the instruction says \"Al final de cada oración indica entre corchetes el número del fragmento de donde salió\". But in this case, since there's no relevant info, maybe just state that.\n\nWait, the user's instruction says: \"Si el contexto no contiene la respuesta, responde solo: 'No encontré esa información en los documentos.'\" So the answer here is that phrase. But the example shows to put the fragment numbers at the end of each sentence. However, since there's no info, the answer is just that phrase without any fragments.\n\nWait, the problem says: \"Responde la pregunta con el contexto, citando los números de fragmento.\" But if the context doesn't have the answer, then respond with \"No encontré esa información en los documentos.\" So the answer is that phrase.\n\nLet me check the context again. Fragment 1 talks about bringing the equipment to the store, repairs done there, no mention of shipping. Fragment 2 is about internal use of equipment, no shipping info. So the answer is that there's no info in the context. So the response is \"No encontré esa información en los documentos.\"\n\nBut the user wants the answer in Spanish, one or two paragraphs. The example says \"responde solo: 'No encontré esa información en los documentos.'\" So the answer is exactly that phrase. But the instruction says \"Al final de cada oración indica entre corchetes el número del fragmento...\" but since there's no info, maybe we don't need to mention any fragments. Wait, the rule says \"Ignora los fragmentos que no sirven para responder. No los copies ni los menciones.\" So since the context doesn't have the answer, the response is just the phrase without any fragments.\n\nYes, so the answer is \"No encontré esa información en los documentos.\"\n</think>\n\nNo encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6725
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6437
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": false
+    }
+  ]
+}

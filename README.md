@@ -75,11 +75,12 @@ Los puertos se cambian en `.env` (`HOST_PORT`, `DB_PORT`, `OLLAMA_PORT`).
 
 ## 🧪 Pruébalo
 
-En [`ejemplos/`](ejemplos/) hay dos documentos de una empresa ficticia:
+En [`ejemplos/`](ejemplos/) hay tres documentos de una empresa ficticia:
 
 ```powershell
 curl.exe -F "archivo=@ejemplos/reglamento-interno.md" http://localhost:8020/api/documentos
 curl.exe -F "archivo=@ejemplos/politica-de-garantias.md" http://localhost:8020/api/documentos
+curl.exe -F "archivo=@ejemplos/politica-de-gastos-y-viaticos.md" http://localhost:8020/api/documentos
 
 curl.exe -X POST http://localhost:8020/api/preguntas -H "Content-Type: application/json" `
   -d '{\"pregunta\": \"¿Cuántos días de vacaciones tengo?\"}'
@@ -117,16 +118,39 @@ Errores: [RFC 9457](docs/errores.md), por ejemplo:
 
 ## 🤖 Sobre el modelo
 
-Por defecto usa **`qwen3:0.6b`** (522 MB) para que funcione en cualquier PC, incluso sin tarjeta de video. Es un modelo muy pequeño: encuentra bien la información, pero a veces redacta de forma imprecisa. Para respuestas de mejor calidad cambia el modelo en `.env`, sin tocar código:
+Por defecto usa **`qwen3:0.6b`** (522 MB) para que funcione en cualquier PC, incluso sin tarjeta de video. Es un modelo muy pequeño: acierta ~70% de las preguntas de la evaluación. Con tarjeta NVIDIA, el mejor resultado medido es **`qwen3:8b`** (~5 GB): **97.6%** (40 de 41 preguntas, igual en 3 corridas). Se cambia en `.env`, sin tocar código:
 
 ```env
-OLLAMA_MODELO_CHAT=qwen3:4b      # ~2.5 GB, mucho mejor redacción
+OLLAMA_MODELO_CHAT=qwen3:8b
 ```
 
 ```powershell
-docker exec rag-ollama ollama pull qwen3:4b
-docker compose up -d api
+docker exec rag-ollama ollama pull qwen3:8b
+docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d
 ```
+
+> ⚠️ **`qwen3:4b` no se recomienda**: ignora la orden de no razonar y devuelve su razonamiento en inglés como respuesta. Se descubrió con la evaluación (ver abajo).
+
+## 📊 Evaluación
+
+La carpeta [`evals/`](evals/README.md) tiene **41 preguntas con su respuesta esperada** sobre 3 documentos (incluidas 9 que los documentos no responden, para ver si el sistema inventa) y un script que se las hace a la API y mide exactitud, recuperación, citas, formato, abstención, tiempos y, opcionalmente, fidelidad con un **LLM como juez**. Genera un reporte HTML que compara corridas.
+
+Cómo se llegó a la configuración actual (qwen3:8b con GPU, 41 preguntas, 3 corridas cada una):
+
+| Cambio | Exactitud |
+|---|---|
+| Configuración inicial (fragmentos por párrafos, similitud mínima 0.6, margen 0.10) | 87.8–92.7% |
+| + fragmentos por sección con solape de oraciones completas | 87.8% |
+| + similitud mínima 0.55 | **97.6%** (40 de 41, en las 3 corridas) |
+| + regla extra en el prompt (descartada) | 92.7% |
+
+Con la primera versión de 24 preguntas también se descubrió que `qwen3:4b` filtra su razonamiento (25% real) y que el margen 0.05 era muy estricto. qwen3:0.6b, el modelo por defecto, queda en ~70%.
+
+```powershell
+service\.venv\Scripts\python evals\evaluar.py --juez qwen3:8b
+```
+
+Detalle, método y lo que se aprendió en [`evals/README.md`](evals/README.md).
 
 ## ⚙️ Configuración
 
@@ -138,8 +162,8 @@ Variables de `service/src/.env` (ver [`.env.example`](service/src/.env.example))
 | `OLLAMA_MODELO_EMBEDDINGS` | `nomic-embed-text` | Modelo de embeddings (768 dimensiones). |
 | `FRAGMENTO_TAMANO` / `FRAGMENTO_SOLAPE` | `500` / `80` | Tamaño de cada fragmento y cuánto se repite del anterior. |
 | `BUSQUEDA_MAX_FRAGMENTOS` | `4` | Fragmentos que recibe el modelo como máximo. |
-| `BUSQUEDA_MIN_SIMILITUD` | `0.6` | Similitud mínima para usar un fragmento. |
-| `BUSQUEDA_MARGEN_SIMILITUD` | `0.05` | Descarta fragmentos que quedan muy por debajo del mejor. |
+| `BUSQUEDA_MIN_SIMILITUD` | `0.55` | Similitud mínima para usar un fragmento (valor elegido con la evaluación). |
+| `BUSQUEDA_MARGEN_SIMILITUD` | `0.10` | Descarta fragmentos que quedan muy por debajo del mejor (valor elegido con la evaluación). |
 | `DOCUMENTOS_MAX_MB` | `5` | Tamaño máximo de archivo. |
 
 ## 🧱 Estructura
@@ -158,7 +182,7 @@ service/src/
 │   ├── services/        # extractor, fragmentador, prompts, documentos, preguntas (el RAG)
 │   └── utils/           # paginación
 ├── migraciones/         # Alembic: extensión vector, tablas e índice HNSW
-└── tests/               # 49 pruebas
+└── tests/               # 107 pruebas
 ```
 
 ## ✅ Pruebas

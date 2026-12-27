@@ -6,5 +6,6 @@ psycopg[binary]>=3.2,<4
 pgvector>=0.3,<0.5
 python-dotenv>=1.0,<2
 httpx>=0.28,<1
-pypdf>=5.0,<7
+pypdf>=7.2,<8
+cryptography>=51,<52  # pypdf la necesita para abrir PDF con cifrado AES (aunque no pidan contraseña)
 python-multipart>=0.0.18,<1

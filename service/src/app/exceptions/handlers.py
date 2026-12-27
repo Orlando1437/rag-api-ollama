@@ -1,3 +1,4 @@
+import json
 import logging
 
 from fastapi import Request
@@ -29,13 +30,23 @@ def http_exception_handler(request: Request, exc: StarletteHTTPException):
 
 
 def validation_exception_handler(request: Request, exc: RequestValidationError):
-    errores = jsonable_encoder(exc.errors())
+    errores = [_serializable(e) for e in exc.errors()]
     primero = errores[0] if errores else {}
     campo = ".".join(str(p) for p in primero.get("loc", []) if p not in ("body", "query", "path"))
     mensaje = primero.get("msg", "Datos no válidos.").removeprefix("Value error, ")
     if campo:
         mensaje = f"{campo}: {mensaje}"
     return problema(request, 422, mensaje, "datos-invalidos", "Datos inválidos", {"errores": errores})
+
+
+def _serializable(error: dict) -> dict:
+    """El error trae lo que envió el cliente (NaN, bytes...): si no cabe en JSON, se omite."""
+    try:
+        limpio = jsonable_encoder(error)
+        json.dumps(limpio, allow_nan=False, ensure_ascii=False).encode("utf-8")
+        return limpio
+    except (TypeError, ValueError):
+        return jsonable_encoder({k: v for k, v in error.items() if k not in ("input", "ctx")})
 
 
 def integrity_error_handler(request: Request, exc: IntegrityError):

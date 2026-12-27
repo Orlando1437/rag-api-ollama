@@ -1,6 +1,6 @@
-from typing import Literal
+from typing import Annotated, Literal
 
-from fastapi import APIRouter, Depends, File, Query, UploadFile
+from fastapi import APIRouter, Depends, File, Path, Query, UploadFile
 from sqlalchemy.orm import Session
 
 from app.clients.ollama import OllamaClient
@@ -9,7 +9,9 @@ from app.dependencies.database import get_db
 from app.dependencies.llm import get_ollama
 from app.schemas.documento import DocumentoOut, EstadoUpdate, FragmentoOut
 from app.services import documento_service
-from app.utils.pagination import PaginationParams, paginated_result
+from app.utils.pagination import MAX_ENTERO, PaginationParams, paginated_result
+
+IdDocumento = Annotated[int, Path(le=MAX_ENTERO)]
 
 router = APIRouter(prefix="/api/documentos", tags=["Documentos"])
 
@@ -58,7 +60,7 @@ def listar(
     summary="Ver documento",
     description="Datos de un documento.",
 )
-def obtener(id_documento: int, db: Session = Depends(get_db)):
+def obtener(id_documento: IdDocumento, db: Session = Depends(get_db)):
     return ok(DocumentoOut.model_validate(documento_service.obtener(db, id_documento)))
 
 
@@ -68,7 +70,7 @@ def obtener(id_documento: int, db: Session = Depends(get_db)):
     summary="Ver fragmentos",
     description="Los pedazos en que se dividió el documento, en orden. Útil para revisar la fragmentación.",
 )
-def listar_fragmentos(id_documento: int, pag: PaginationParams = Depends(), db: Session = Depends(get_db)):
+def listar_fragmentos(id_documento: IdDocumento, pag: PaginationParams = Depends(), db: Session = Depends(get_db)):
     items, total = documento_service.listar_fragmentos(db, id_documento, pag.limit, pag.offset)
     datos = [FragmentoOut.model_validate(f) for f in items]
     return ok(paginated_result(datos, total, pag.limit, pag.offset))
@@ -80,7 +82,7 @@ def listar_fragmentos(id_documento: int, pag: PaginationParams = Depends(), db: 
     summary="Activar o anular documento",
     description="Un documento ANULADO deja de usarse para responder preguntas. No se borra nada.",
 )
-def cambiar_estado(id_documento: int, datos: EstadoUpdate, db: Session = Depends(get_db)):
+def cambiar_estado(id_documento: IdDocumento, datos: EstadoUpdate, db: Session = Depends(get_db)):
     documento = documento_service.cambiar_estado(db, id_documento, datos.estado)
     mensaje = "Documento activado correctamente" if datos.estado == "ACTIVO" else "Documento anulado correctamente"
     return ok(DocumentoOut.model_validate(documento), mensaje)

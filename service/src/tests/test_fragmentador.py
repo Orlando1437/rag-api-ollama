@@ -23,12 +23,63 @@ def test_ningun_fragmento_supera_el_tamano():
     assert all(len(f) <= 200 for f in fragmentos)
 
 
-def test_solape_repite_el_final_del_anterior():
-    texto = "\n\n".join(f"Párrafo {i} con varias palabras para llenar el espacio disponible." for i in range(6))
+def test_solape_repite_oraciones_completas_del_anterior():
+    texto = "\n\n".join(f"Párrafo {i} con varias palabras. Cierre corto {i}." for i in range(8))
     fragmentos = fragmentar(texto, 150, 40)
+    assert len(fragmentos) > 1
     for anterior, siguiente in zip(fragmentos, fragmentos[1:]):
-        ultima_palabra = anterior.split()[-1]
-        assert ultima_palabra in siguiente
+        ultima_oracion = anterior.split(". ")[-1].split("\n\n")[-1]
+        assert siguiente.startswith(ultima_oracion)
+
+
+def test_solape_nunca_corta_una_oracion():
+    # Caso real que fallaba: el solape empezaba en "en un mismo mes se descuentan..."
+    texto = ("Se considera tardanza llegar después de las 8:40. "
+             "Tres tardanzas en un mismo mes se descuentan como medio día de trabajo.\n\n"
+             + "Otro párrafo con información distinta que ocupa bastante espacio.")
+    fragmentos = fragmentar(texto, 180, 80)
+    assert fragmentos[1].startswith("Tres tardanzas en un mismo mes")
+
+
+def test_sin_solape_si_la_ultima_oracion_no_entra():
+    texto = "\n\n".join("Una oración bastante larga que no entra en el solape pedido." for _ in range(4))
+    fragmentos = fragmentar(texto, 130, 20)
+    assert all(f.startswith("Una oración") for f in fragmentos)
+
+
+def test_cada_titulo_empieza_un_fragmento_con_su_titulo():
+    texto = ("# Reglamento\n\n## Horario\n\nSe entra a las 8:30.\n\n"
+             "## Vacaciones\n\nSon 30 días al año.")
+    assert fragmentar(texto, 300, 40) == [
+        "Horario\n\nSe entra a las 8:30.",
+        "Vacaciones\n\nSon 30 días al año.",
+    ]
+
+
+def test_el_solape_no_cruza_secciones():
+    texto = "## A\n\nPrimera oración de A.\n\n## B\n\nPrimera oración de B."
+    fragmentos = fragmentar(texto, 300, 100)
+    assert "de A" not in fragmentos[1]
+
+
+def test_titulo_pegado_a_su_parrafo():
+    assert fragmentar("## Horario\nSe entra a las 8:30.", 300, 40) == ["Horario\n\nSe entra a las 8:30."]
+
+
+def test_usa_el_titulo_mas_cercano():
+    texto = "# Doc\n\n## A\n\n### A1\n\nTexto uno.\n\n## B\n\nTexto dos."
+    assert fragmentar(texto, 300, 0) == ["A1\n\nTexto uno.", "B\n\nTexto dos."]
+
+
+def test_secciones_largas_respetan_el_tamano_con_la_ruta():
+    texto = "# Título del documento\n\n## Sección\n\n" + "Una oración de relleno. " * 60
+    fragmentos = fragmentar(texto, 200, 40)
+    assert len(fragmentos) > 1
+    assert all(len(f) <= 200 and f.startswith("Sección") for f in fragmentos)
+
+
+def test_documento_solo_con_titulos():
+    assert fragmentar("# Solo un título", 100, 10) == ["Solo un título"]
 
 
 def test_saltos_de_linea_sueltos_se_unen():

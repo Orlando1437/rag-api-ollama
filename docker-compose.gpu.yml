@@ -1,0 +1,11 @@
+# Opcional, para equipos con tarjeta NVIDIA: Ollama usa la GPU (modelos de 4B u 8B responden mucho más rápido).
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

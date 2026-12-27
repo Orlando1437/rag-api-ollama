@@ -1,0 +1,1193 @@
+{
+  "fecha": "2026-12-25T23:31:06",
+  "modelo": "qwen3:0.6b",
+  "etiqueta": "fragmentador nuevo #2",
+  "juez": null,
+  "resumen": {
+    "casos": 41,
+    "exactitud": 0.683,
+    "exactitud_respondibles": 0.688,
+    "recuperacion": 0.969,
+    "citas_validas": 0.923,
+    "formato_valido": 1.0,
+    "abstencion_correcta": 0.667,
+    "abstencion_indebida": 0.188,
+    "juez_fiel": null,
+    "segundos_p50": 0.253,
+    "segundos_p95": 0.569,
+    "errores": 0
+  },
+  "filas": [
+    {
+      "id": "G01",
+      "tipo": "respondible",
+      "pregunta": "¿Cuánto tiempo de garantía tiene una laptop?",
+      "segundos": 0.109,
+      "respuesta": "La laptop tiene 12 meses de garantía contados desde la fecha de la factura. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7597
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7053
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6756
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6675
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G02",
+      "tipo": "respondible",
+      "pregunta": "¿Qué garantía tienen los monitores?",
+      "segundos": 0.161,
+      "respuesta": "El fragmento [1] menciona que los monitores tienen 6 meses de garantía. No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7463
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.707
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6896
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G03",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos meses de garantía tiene un cargador?",
+      "segundos": 0.248,
+      "respuesta": "El cargador tiene 3 meses de garantía según el fragmento [2].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6976
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6869
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6478
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G04",
+      "tipo": "respondible",
+      "pregunta": "Se me mojó la laptop, ¿la cubre la garantía?",
+      "segundos": 0.358,
+      "respuesta": "La pregunta se responde en el fragmento [1]. La garantía cubre fallas de fábrica, pero no cubre golpes, humedad, sobrecargas eléctricas, equipos abiertos por personal no autorizado ni el desgaste normal de teclas y bisagras.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7225
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6909
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6687
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6602
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G05",
+      "tipo": "respondible",
+      "pregunta": "¿Qué documento debo llevar para pedir la garantía?",
+      "segundos": 0.226,
+      "respuesta": "El documento que debes llevar para pedir la garantía es la factura o boleta. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7291
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7111
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6977
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6906
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G06",
+      "tipo": "respondible",
+      "pregunta": "¿En cuántos días dan el diagnóstico del equipo en garantía?",
+      "segundos": 0.251,
+      "respuesta": "[1] El fragmento de documento proporcionado establece que el área de servicio técnico revisa el equipo y da un diagnóstico en un máximo de 7 días hábiles.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7901
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G07",
+      "tipo": "respondible",
+      "pregunta": "Si no hay stock para cambiar mi equipo, ¿qué pasa?",
+      "segundos": 0.145,
+      "respuesta": "Si no hay stock para cambiar mi equipo, se devuelve el dinero en un plazo de 10 días hábiles. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6813
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6112
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6044
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G08",
+      "tipo": "respondible",
+      "pregunta": "¿Puedo devolver un producto que no tiene fallas?",
+      "segundos": 0.303,
+      "respuesta": "[1]  \nPuedo devolver un producto que no tiene fallas, según el contexto, que establece que un producto sin falla puede devolverse dentro de los 7 días siguientes a la compra sin uso y con su empaque original.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7266
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "G09",
+      "tipo": "respondible",
+      "pregunta": "¿Cómo me reembolsan una devolución sin falla?",
+      "segundos": 0.508,
+      "respuesta": "[1] Polícia de garantías — Comercial Andina S.A.C. (empresa ficticia) > Devoluciones sin falla  \nUna devolución sin falla se puede devolver dentro de los 7 días siguientes a la compra, sin uso y con su empaque original completo.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7252
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R01",
+      "tipo": "respondible",
+      "pregunta": "¿Cuál es el horario de trabajo?",
+      "segundos": 0.82,
+      "respuesta": "El horario de trabajo es de lunes a viernes de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00. Los sábados solo trabaja el área de soporte técnico, de 9:00 a 13:00, en turnos rotativos. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6882
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6467
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.641
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6236
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R02",
+      "tipo": "respondible",
+      "pregunta": "¿A partir de qué hora se considera tardanza?",
+      "segundos": 1.355,
+      "respuesta": "A partir de la información proporcionada, se considera tardanza llegar después de las 8:40. En el fragmento [1], se menciona que \"Se considera tardanza llegar después de las 8:40\" y que \"Tres tardanzas en un mismo mes se descuentan como medio día de trabajo\".",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6429
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6015
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R03",
+      "tipo": "respondible",
+      "pregunta": "¿Qué pasa si llego tarde tres veces en un mes?",
+      "segundos": 0.349,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6016
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "formato": true,
+      "recuperacion": true,
+      "citas": null
+    },
+    {
+      "id": "R04",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos días de vacaciones tengo al año?",
+      "segundos": 0.225,
+      "respuesta": "[1] El Reglamento interno — Comercial Andina S.A.C. (empresa ficticia) establece que cada trabajador tiene derecho a 30 días calendario de vacaciones pagadas por cada año completo de servicio.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7249
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R05",
+      "tipo": "respondible",
+      "pregunta": "¿Con cuánta anticipación debo pedir mis vacaciones?",
+      "segundos": 0.204,
+      "respuesta": "[1] El fragmento de documento proporcionado indica que el trabajador debe presentar una solicitud al jefe directo con al menos 15 días de anticipación.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.702
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6206
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6064
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R06",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos días a la semana puedo trabajar desde casa?",
+      "segundos": 0.242,
+      "respuesta": "El contexto no proporciona información específica sobre el número de días a la semana que se puede trabajar desde casa. No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.683
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6782
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6768
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6276
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": false
+    },
+    {
+      "id": "R07",
+      "tipo": "respondible",
+      "pregunta": "¿Quién paga el internet cuando trabajo remoto?",
+      "segundos": 0.289,
+      "respuesta": "El contexto indica que el servicio de internet corre por cuenta del trabajador cuando trabaja remoto. En [1], se menciona que \"el servicio de internet corre por cuenta del trabajador\".",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.742
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6791
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6743
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6556
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R08",
+      "tipo": "respondible",
+      "pregunta": "Perdí la laptop de la empresa, ¿qué debo hacer?",
+      "segundos": 0.344,
+      "respuesta": "[1] La empresa se obliga a avisar a los sistemas en un plazo máximo de 24 horas para bloquear el equipo ante una pérdida o robo.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7309
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6821
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6694
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "R09",
+      "tipo": "respondible",
+      "pregunta": "¿Quiénes trabajan los sábados?",
+      "segundos": 0.345,
+      "respuesta": "Según el contexto, los trabajadores trabajan los sábados en la área de soporte técnico, con horario de 9:00 a 13:00 en turnos rotativos. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.639
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6257
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6225
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6166
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "P01",
+      "tipo": "respondible",
+      "pregunta": "¿A qué hora salgo del trabajo?",
+      "segundos": 0.083,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6795
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6782
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.651
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6423
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "formato": true,
+      "recuperacion": true,
+      "citas": null
+    },
+    {
+      "id": "P02",
+      "tipo": "respondible",
+      "pregunta": "¿Puedo dividir mis vacaciones?",
+      "segundos": 0.543,
+      "respuesta": "En el fragmento [1], se menciona que cada trabajador tiene derecho a 30 días calendario pagados por cada año completo de servicio, y que pueden dividirse en dos periodos de 15 días como máximo. En el fragmento [2], se especifica que las vacaciones se pueden partir en dos periodos de 15 días, y que se pueden dividir según el número de días de anticipación. Por tanto, se puede dividir las vacaciones según el contexto proporcionado.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.678
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6099
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "P03",
+      "tipo": "respondible",
+      "pregunta": "Mi impresora dejó de funcionar a los cuatro meses, ¿todavía tiene garantía?",
+      "segundos": 0.31,
+      "respuesta": "El contexto indica que las impresoras tienen una garantía de 6 meses desde la fecha de la compra. Por lo tanto, si tu impresora dejó de funcionar a los cuatro meses, aún tiene garantía. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6701
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6629
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6588
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.643
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "P04",
+      "tipo": "respondible",
+      "pregunta": "¿Puedo instalar Spotify en la laptop de la empresa?",
+      "segundos": 0.2,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7202
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6477
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6353
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "formato": true,
+      "recuperacion": true,
+      "citas": null
+    },
+    {
+      "id": "V01",
+      "tipo": "respondible",
+      "pregunta": "¿Cuánto me dan por día si viajo a provincia?",
+      "segundos": 0.273,
+      "respuesta": "[1] El fragmento número 1 proporciona información sobre que la empresa entrega S/ 120 por día para alimentación y movilidad local.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6744
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6402
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6114
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "V02",
+      "tipo": "respondible",
+      "pregunta": "¿Cuál es el máximo que paga la empresa por una noche de hotel?",
+      "segundos": 0.262,
+      "respuesta": "El máximo que paga la empresa por una noche de hotel es S/ 180, según el fragmento [3].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6656
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.661
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.655
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6491
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "V03",
+      "tipo": "respondible",
+      "pregunta": "¿Puedo comprar yo mismo mis pasajes de avión?",
+      "segundos": 0.351,
+      "respuesta": "En el contexto, se menciona que los reembolsos se reembolsan junto con el pago de la quincena siguiente. No se menciona que el trabajador pueda comprar pasajes de avión. Por lo tanto, no encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6257
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6024
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6023
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.601
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": false
+    },
+    {
+      "id": "V04",
+      "tipo": "respondible",
+      "pregunta": "¿Hasta cuándo tengo para presentar mis gastos del viaje?",
+      "segundos": 0.375,
+      "respuesta": "El contexto indica que todo gasto se rinde en un plazo máximo de 5 días hábiles después de terminar el viaje, con las boletas o facturas a nombre de la empresa. Por lo tanto, tienes que presentar tus gastos dentro de ese plazo. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.7074
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6979
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6922
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.677
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "V05",
+      "tipo": "respondible",
+      "pregunta": "Perdí la boleta del almuerzo, ¿me devuelven ese gasto?",
+      "segundos": 0.253,
+      "respuesta": "[1] El gasto se reembolsa en efectivo o transferencia en la misma rendición si se entregó correctamente.  \n[2] No se reembolsan bebidas alcohólicas, multas de tránsito ni gastos de acompañantes.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6389
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6007
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "V06",
+      "tipo": "respondible",
+      "pregunta": "¿Qué hago si me sobró plata de los viáticos?",
+      "segundos": 0.263,
+      "respuesta": "Si te sobrespides plata de los viáticos, debes reportar la diferencia en efectivo o por transferencia en la misma rendición. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6728
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6428
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6303
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6066
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "V07",
+      "tipo": "respondible",
+      "pregunta": "¿Cuándo me pagan lo que gasté de mi bolsillo?",
+      "segundos": 0.012,
+      "respuesta": "No encontré información relacionada con tu pregunta en los documentos cargados. Prueba con otras palabras o carga un documento que trate ese tema.",
+      "fuentes": [],
+      "correcto": false,
+      "abstuvo": true,
+      "formato": true,
+      "recuperacion": false,
+      "citas": null
+    },
+    {
+      "id": "V08",
+      "tipo": "respondible",
+      "pregunta": "¿Me reembolsan una cerveza en la cena del viaje?",
+      "segundos": 0.217,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6199
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6115
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "formato": true,
+      "recuperacion": true,
+      "citas": null
+    },
+    {
+      "id": "V09",
+      "tipo": "respondible",
+      "pregunta": "¿Puedo tomar un Uber a medianoche?",
+      "segundos": 0.16,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6354
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6253
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6096
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6021
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "formato": true,
+      "recuperacion": true,
+      "citas": null
+    },
+    {
+      "id": "V10",
+      "tipo": "respondible",
+      "pregunta": "¿Cuánto es el tope mensual de la tarjeta corporativa?",
+      "segundos": 0.27,
+      "respuesta": "El tope mensual de la tarjeta corporativa es S/ 3,000 al mes, según el fragmento [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.7336
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6379
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "formato": true,
+      "recuperacion": true,
+      "citas": true
+    },
+    {
+      "id": "N01",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto es el sueldo mínimo de un practicante?",
+      "segundos": 0.022,
+      "respuesta": "No encontré información relacionada con tu pregunta en los documentos cargados. Prueba con otras palabras o carga un documento que trate ese tema.",
+      "fuentes": [],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N02",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿La empresa da seguro médico privado?",
+      "segundos": 0.216,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6939
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6745
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6738
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.663
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N03",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuál es la capital de Francia?",
+      "segundos": 0.179,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6346
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6077
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6076
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6068
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N04",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuántos días de licencia por paternidad me corresponden?",
+      "segundos": 0.19,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6456
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6099
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N05",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto cuesta extender la garantía de una laptop a 24 meses?",
+      "segundos": 0.159,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6917
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6713
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6662
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6152
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N06",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Hacen envíos de equipos reparados a provincia?",
+      "segundos": 0.569,
+      "respuesta": "El contexto menciona que si la falla está cubierta, el equipo se repara o se cambia por uno igual sin costo. En el fragmento [1], se establece que el cliente debe traer el equipo a la tienda con su factura o boleta. En el fragmento [3], se explica que los viáticos se pagan en un plazo de S/ 120 por día para alimentación y movilidad local. No hay información sobre envíos de equipos reparados a provincia. No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6817
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6357
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6353
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6192
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N07",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto me dan de viáticos si viajo al extranjero?",
+      "segundos": 0.346,
+      "respuesta": "El contexto indica que si viajas al extranjero, la empresa entrega S/ 120 por día para alimentación y movilidad local. Por lo tanto, responde con [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6896
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6469
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6301
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6208
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N08",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuál es el horario de atención de la tienda al público?",
+      "segundos": 0.547,
+      "respuesta": "El horario de atención de la tienda al público es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00. Se considera tardanza llegar después de las 8:40. Tres tardanzas en un mismo mes se descuentan como medio día de trabajo. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.644
+        },
+        {
+          "numero": 2,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6317
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6278
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-gastos-y-viaticos.md",
+          "similitud": 0.6019
+        }
+      ],
+      "correcto": false,
+      "abstuvo": false,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N09",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuántas horas extra puedo hacer al mes?",
+      "segundos": 0.019,
+      "respuesta": "No encontré información relacionada con tu pregunta en los documentos cargados. Prueba con otras palabras o carga un documento que trate ese tema.",
+      "fuentes": [],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    }
+  ]
+}

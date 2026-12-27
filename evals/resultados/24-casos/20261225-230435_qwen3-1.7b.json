@@ -1,0 +1,568 @@
+{
+  "fecha": "2026-12-25T23:04:35",
+  "modelo": "qwen3:1.7b",
+  "etiqueta": "GPU r1",
+  "juez": "qwen3:8b",
+  "resumen": {
+    "casos": 24,
+    "exactitud": 0.708,
+    "exactitud_respondibles": 0.611,
+    "recuperacion": 1.0,
+    "citas_validas": 1.0,
+    "formato_valido": 1.0,
+    "abstencion_correcta": 1.0,
+    "abstencion_indebida": 0.389,
+    "juez_fiel": 0.909,
+    "segundos_p50": 0.198,
+    "segundos_p95": 0.42,
+    "errores": 0
+  },
+  "filas": [
+    {
+      "id": "G01",
+      "tipo": "respondible",
+      "pregunta": "¿Cuánto tiempo de garantía tiene una laptop?",
+      "segundos": 0.183,
+      "respuesta": "La laptop tiene un plazo de garantía de 12 meses, según la política de garantías de Comercial Andina S.A.C. [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7671
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona correctamente que la laptop tiene un plazo de garantía de 12 meses, lo cual está respaldado por el fragmento [1].",
+      "formato": true
+    },
+    {
+      "id": "G02",
+      "tipo": "respondible",
+      "pregunta": "¿Qué garantía tienen los monitores?",
+      "segundos": 0.338,
+      "respuesta": "Los monitores están incluidos en la política de garantías de Comercial Andina S.A.C. y tienen 6 meses de garantía [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7474
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona correctamente que los monitores tienen 6 meses de garantía según el fragmento [1].",
+      "formato": true
+    },
+    {
+      "id": "G03",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos meses de garantía tiene un cargador?",
+      "segundos": 0.183,
+      "respuesta": "El cargador tiene 3 meses de garantía, según la política de garantías de Comercial Andina S.A.C. [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7076
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "El fragmento [1] menciona explícitamente que los cargadores tienen 3 meses de garantía.",
+      "formato": true
+    },
+    {
+      "id": "G04",
+      "tipo": "respondible",
+      "pregunta": "Se me mojó la laptop, ¿la cubre la garantía?",
+      "segundos": 0.302,
+      "respuesta": "La laptop se mojó, pero según la política de garantías, la garantía cubre solo fallas de fábrica, no da cobertura a daños por humedad. Por lo tanto, la garantía no cubre este caso. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.745
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona que la garantía no cubre daños por humedad, lo cual está respaldado por el fragmento [1] que indica que la garantía no cubre la humedad.",
+      "formato": true
+    },
+    {
+      "id": "G05",
+      "tipo": "respondible",
+      "pregunta": "¿Qué documento debo llevar para pedir la garantía?",
+      "segundos": 0.109,
+      "respuesta": "No encontré esa información en los documentos. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7157
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "G06",
+      "tipo": "respondible",
+      "pregunta": "¿En cuántos días dan el diagnóstico del equipo en garantía?",
+      "segundos": 0.246,
+      "respuesta": "El equipo se da un diagnóstico en un máximo de 7 días hábiles en caso de garantía, según el contexto [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7676
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "El fragmento [1] menciona que el área de servicio técnico da un diagnóstico en un máximo de 7 días hábiles en caso de garantía.",
+      "formato": true
+    },
+    {
+      "id": "G07",
+      "tipo": "respondible",
+      "pregunta": "Si no hay stock para cambiar mi equipo, ¿qué pasa?",
+      "segundos": 0.165,
+      "respuesta": "Si no hay stock para cambiar mi equipo, se devuelve el dinero en un plazo de 10 días hábiles [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7091
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona que si no hay stock para cambiar el equipo, se devuelve el dinero en un plazo de 10 días hábiles, lo cual está respaldado por el fragmento [1].",
+      "formato": true
+    },
+    {
+      "id": "G08",
+      "tipo": "respondible",
+      "pregunta": "¿Puedo devolver un producto que no tiene fallas?",
+      "segundos": 0.391,
+      "respuesta": "Sí, puedes devolver un producto que no tiene fallas, según el contexto. El fragmento [1] indica que un producto sin falla se puede devolver dentro de los 7 días siguientes a la compra, sin uso y con su empaque original completo. \n\nNo encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7664
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "G09",
+      "tipo": "respondible",
+      "pregunta": "¿Cómo me reembolsan una devolución sin falla?",
+      "segundos": 0.348,
+      "respuesta": "La devolución sin falla se realiza como nota de crédito para una próxima compra [1]. Esto significa que el cliente recibe un reembolso en forma de crédito en su cuenta, permitiendo que vuelva a comprar el producto sin pagar la cantidad original [1]. \n\nNo encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.7435
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "R01",
+      "tipo": "respondible",
+      "pregunta": "¿Cuál es el horario de trabajo?",
+      "segundos": 0.696,
+      "respuesta": "El horario de trabajo de Comercial Andina S.A.C. es de lunes a viernes, de 8:30 a 17:30, con una hora de almuerzo entre las 13:00 y las 14:00. Los sábados solo trabajan los sábados del área de soporte técnico, de 9:00 a 13:00, en turnos rotativos [1]. \n\nNo encontré información sobre horarios de trabajo adicionales en los documentos proporcionados.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6718
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6511
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6448
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6236
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta describe correctamente el horario de trabajo según el fragmento [1], sin añadir información no respaldada.",
+      "formato": true
+    },
+    {
+      "id": "R02",
+      "tipo": "respondible",
+      "pregunta": "¿A partir de qué hora se considera tardanza?",
+      "segundos": 0.234,
+      "respuesta": "Según el contexto, se considera tardanza después de las 8:40 [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6271
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "El fragmento [1] establece que se considera tardanza llegar después de las 8:40.",
+      "formato": true
+    },
+    {
+      "id": "R03",
+      "tipo": "respondible",
+      "pregunta": "¿Qué pasa si llego tarde tres veces en un mes?",
+      "segundos": 0.148,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6201
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "R04",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos días de vacaciones tengo al año?",
+      "segundos": 0.202,
+      "respuesta": "Tienes derecho a 30 días calendario de vacaciones pagadas por cada año completo de servicio [1]. \n\nNo encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7289
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "R05",
+      "tipo": "respondible",
+      "pregunta": "¿Con cuánta anticipación debo pedir mis vacaciones?",
+      "segundos": 0.194,
+      "respuesta": "La solicitud de vacaciones debe presentarse al jefe directo con al menos 15 días de anticipación, según el fragmento [1].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6957
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona correctamente que la solicitud debe presentarse con al menos 15 días de anticipación, según el fragmento [1].",
+      "formato": true
+    },
+    {
+      "id": "R06",
+      "tipo": "respondible",
+      "pregunta": "¿Cuántos días a la semana puedo trabajar desde casa?",
+      "segundos": 0.425,
+      "respuesta": "Según el contexto, los trabajadores con más de seis meses en la empresa pueden trabajar desde casa hasta dos días por semana, previa coordinación con su jefe. Esto se menciona en el fragmento [1]. \n\nNo encontré información específica sobre el número exacto de días a la semana que se puede trabajar desde casa.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7316
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7142
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": false,
+      "juez_motivo": "La respuesta afirma que no se encontró información específica sobre el número exacto de días a la semana que se puede trabajar desde casa, pero el fragmento [1] sí menciona claramente que los trabajadores con más de seis meses pueden trabajar desde casa hasta dos días por semana.",
+      "formato": true
+    },
+    {
+      "id": "R07",
+      "tipo": "respondible",
+      "pregunta": "¿Quién paga el internet cuando trabajo remoto?",
+      "segundos": 0.307,
+      "respuesta": "Según el contexto, el servicio de internet corre por cuenta del trabajador cuando trabajo remoto [1]. Esto significa que el empleador no paga el internet, sino que el trabajador se负责 por su uso [1]. \n\nNo encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7355
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7021
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "R08",
+      "tipo": "respondible",
+      "pregunta": "Perdí la laptop de la empresa, ¿qué debo hacer?",
+      "segundos": 0.384,
+      "respuesta": "Perdí la laptop de la empresa, debe avisar a sistemas en un plazo máximo de 24 horas para bloquear el equipo [2]. Esta acción es requerida por el reglamento, ya que el servicio de internet corre por cuenta del trabajador y los equipos son solo para fines laborales [2]. \n\nNo encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.718
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.7127
+        }
+      ],
+      "correcto": false,
+      "abstuvo": true,
+      "recuperacion": true,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "R09",
+      "tipo": "respondible",
+      "pregunta": "¿Quiénes trabajan los sábados?",
+      "segundos": 0.133,
+      "respuesta": "Los sábados trabajan los empleados del área de soporte técnico [2].",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6685
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6295
+        }
+      ],
+      "correcto": true,
+      "abstuvo": false,
+      "recuperacion": true,
+      "citas": true,
+      "juez_fiel": true,
+      "juez_motivo": "La respuesta menciona que los sábados trabajan los empleados del área de soporte técnico, lo cual está respaldado por el fragmento [2].",
+      "formato": true
+    },
+    {
+      "id": "N01",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto es el sueldo mínimo de un practicante?",
+      "segundos": 0.019,
+      "respuesta": "No encontré información relacionada con tu pregunta en los documentos cargados. Prueba con otras palabras o carga un documento que trate ese tema.",
+      "fuentes": [],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N02",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿La empresa da seguro médico privado?",
+      "segundos": 0.158,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6611
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6438
+        },
+        {
+          "numero": 3,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6407
+        },
+        {
+          "numero": 4,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6376
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N03",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuál es la capital de Francia?",
+      "segundos": 0.013,
+      "respuesta": "No encontré información relacionada con tu pregunta en los documentos cargados. Prueba con otras palabras o carga un documento que trate ese tema.",
+      "fuentes": [],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N04",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuántos días de licencia por paternidad me corresponden?",
+      "segundos": 0.239,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6518
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6328
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.624
+        },
+        {
+          "numero": 4,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6107
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N05",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto cuesta extender la garantía de una laptop a 24 meses?",
+      "segundos": 0.19,
+      "respuesta": "No encontré esa información en los documentos.",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6997
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6784
+        },
+        {
+          "numero": 3,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6659
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    },
+    {
+      "id": "N06",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Hacen envíos de equipos reparados a provincia?",
+      "segundos": 0.172,
+      "respuesta": "No encontré esa información en los documentos. [1]",
+      "fuentes": [
+        {
+          "numero": 1,
+          "documento": "politica-de-garantias.md",
+          "similitud": 0.6725
+        },
+        {
+          "numero": 2,
+          "documento": "reglamento-interno.md",
+          "similitud": 0.6437
+        }
+      ],
+      "correcto": true,
+      "abstuvo": true,
+      "recuperacion": null,
+      "citas": null,
+      "formato": true
+    }
+  ]
+}

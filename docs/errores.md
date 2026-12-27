@@ -46,7 +46,7 @@ Los errores propios del framework (ruta inexistente, método no permitido, error
 
 ## documento-sin-texto
 
-**422.** El archivo está vacío, el PDF está dañado o protegido, o es un PDF escaneado (solo imágenes). Para un escaneado hay que pasarlo antes por un OCR.
+**422.** El archivo está vacío o no es de texto (un binario renombrado), el PDF está dañado, protegido o no se puede procesar, o es un PDF escaneado (solo imágenes). Para un escaneado hay que pasarlo antes por un OCR.
 
 ## documento-duplicado
 

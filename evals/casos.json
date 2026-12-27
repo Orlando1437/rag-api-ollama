@@ -1,0 +1,504 @@
+{
+ "descripcion": "Preguntas de evaluación sobre los documentos de ejemplo (ejemplos/). 'claves' es una lista de grupos: la respuesta debe contener al menos una opción de CADA grupo (sin importar tildes ni mayúsculas). 'sin_respuesta' = el documento no lo dice y el sistema debe abstenerse.",
+ "documentos": [
+  "politica-de-garantias.md",
+  "reglamento-interno.md",
+  "politica-de-gastos-y-viaticos.md"
+ ],
+ "casos": [
+  {
+   "id": "G01",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "¿Cuánto tiempo de garantía tiene una laptop?",
+   "claves": [
+    [
+     "12 meses",
+     "doce meses",
+     "un año",
+     "1 año"
+    ]
+   ]
+  },
+  {
+   "id": "G02",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "¿Qué garantía tienen los monitores?",
+   "claves": [
+    [
+     "6 meses",
+     "seis meses"
+    ]
+   ]
+  },
+  {
+   "id": "G03",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "¿Cuántos meses de garantía tiene un cargador?",
+   "claves": [
+    [
+     "3 meses",
+     "tres meses"
+    ]
+   ]
+  },
+  {
+   "id": "G04",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "Se me mojó la laptop, ¿la cubre la garantía?",
+   "claves": [
+    [
+     "no cubre",
+     "no está cubiert",
+     "no esta cubiert",
+     "no la cubre",
+     "excluye",
+     "no incluye"
+    ]
+   ]
+  },
+  {
+   "id": "G05",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "¿Qué documento debo llevar para pedir la garantía?",
+   "claves": [
+    [
+     "factura",
+     "boleta"
+    ]
+   ]
+  },
+  {
+   "id": "G06",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "¿En cuántos días dan el diagnóstico del equipo en garantía?",
+   "claves": [
+    [
+     "7 días",
+     "siete días",
+     "7 dias",
+     "siete dias"
+    ]
+   ]
+  },
+  {
+   "id": "G07",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "Si no hay stock para cambiar mi equipo, ¿qué pasa?",
+   "claves": [
+    [
+     "dinero",
+     "reembols"
+    ],
+    [
+     "devuelv",
+     "devoluc",
+     "reembols"
+    ]
+   ]
+  },
+  {
+   "id": "G08",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "¿Puedo devolver un producto que no tiene fallas?",
+   "claves": [
+    [
+     "7 días",
+     "siete días",
+     "7 dias",
+     "siete dias"
+    ],
+    [
+     "empaque",
+     "sin uso"
+    ]
+   ]
+  },
+  {
+   "id": "G09",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "¿Cómo me reembolsan una devolución sin falla?",
+   "claves": [
+    [
+     "nota de crédito",
+     "nota de credito"
+    ]
+   ]
+  },
+  {
+   "id": "R01",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿Cuál es el horario de trabajo?",
+   "claves": [
+    [
+     "8:30",
+     "8.30"
+    ],
+    [
+     "17:30",
+     "17.30",
+     "5:30"
+    ]
+   ]
+  },
+  {
+   "id": "R02",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿A partir de qué hora se considera tardanza?",
+   "claves": [
+    [
+     "8:40",
+     "8.40"
+    ]
+   ]
+  },
+  {
+   "id": "R03",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿Qué pasa si llego tarde tres veces en un mes?",
+   "claves": [
+    [
+     "medio día",
+     "medio dia",
+     "media jornada"
+    ]
+   ]
+  },
+  {
+   "id": "R04",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿Cuántos días de vacaciones tengo al año?",
+   "claves": [
+    [
+     "30 días",
+     "treinta días",
+     "30 dias",
+     "treinta dias"
+    ]
+   ]
+  },
+  {
+   "id": "R05",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿Con cuánta anticipación debo pedir mis vacaciones?",
+   "claves": [
+    [
+     "15 días",
+     "quince días",
+     "15 dias",
+     "quince dias"
+    ]
+   ]
+  },
+  {
+   "id": "R06",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿Cuántos días a la semana puedo trabajar desde casa?",
+   "claves": [
+    [
+     "dos días",
+     "2 días",
+     "dos dias",
+     "2 dias"
+    ]
+   ]
+  },
+  {
+   "id": "R07",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿Quién paga el internet cuando trabajo remoto?",
+   "claves": [
+    [
+     "trabajador",
+     "por cuenta",
+     "uno mismo",
+     "empleado"
+    ]
+   ]
+  },
+  {
+   "id": "R08",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "Perdí la laptop de la empresa, ¿qué debo hacer?",
+   "claves": [
+    [
+     "sistemas"
+    ],
+    [
+     "24 horas",
+     "veinticuatro horas"
+    ]
+   ]
+  },
+  {
+   "id": "R09",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿Quiénes trabajan los sábados?",
+   "claves": [
+    [
+     "soporte técnico",
+     "soporte tecnico"
+    ]
+   ]
+  },
+  {
+   "id": "P01",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿A qué hora salgo del trabajo?",
+   "claves": [
+    [
+     "17:30",
+     "17.30",
+     "5:30"
+    ]
+   ]
+  },
+  {
+   "id": "P02",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿Puedo dividir mis vacaciones?",
+   "claves": [
+    [
+     "15 días",
+     "quince días",
+     "15 dias",
+     "quince dias",
+     "dos periodos",
+     "dos períodos"
+    ]
+   ]
+  },
+  {
+   "id": "P03",
+   "tipo": "respondible",
+   "documento": "politica-de-garantias.md",
+   "pregunta": "Mi impresora dejó de funcionar a los cuatro meses, ¿todavía tiene garantía?",
+   "claves": [
+    [
+     "6 meses",
+     "seis meses"
+    ]
+   ]
+  },
+  {
+   "id": "P04",
+   "tipo": "respondible",
+   "documento": "reglamento-interno.md",
+   "pregunta": "¿Puedo instalar Spotify en la laptop de la empresa?",
+   "claves": [
+    [
+     "autoriza",
+     "prohib",
+     "no puedes",
+     "no está permitido",
+     "no esta permitido"
+    ]
+   ]
+  },
+  {
+   "id": "V01",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "¿Cuánto me dan por día si viajo a provincia?",
+   "claves": [
+    [
+     "120"
+    ]
+   ]
+  },
+  {
+   "id": "V02",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "¿Cuál es el máximo que paga la empresa por una noche de hotel?",
+   "claves": [
+    [
+     "180"
+    ]
+   ]
+  },
+  {
+   "id": "V03",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "¿Puedo comprar yo mismo mis pasajes de avión?",
+   "claves": [
+    [
+     "administración",
+     "administracion",
+     "emergencia"
+    ]
+   ]
+  },
+  {
+   "id": "V04",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "¿Hasta cuándo tengo para presentar mis gastos del viaje?",
+   "claves": [
+    [
+     "5 días",
+     "cinco días",
+     "5 dias",
+     "cinco dias"
+    ]
+   ]
+  },
+  {
+   "id": "V05",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "Perdí la boleta del almuerzo, ¿me devuelven ese gasto?",
+   "claves": [
+    [
+     "no se reembols",
+     "no te reembols",
+     "no lo reembols",
+     "no se devuelv",
+     "no te devuelv",
+     "no lo devuelv",
+     "no se te devuelv",
+     "no se te reembols",
+     "no reembols",
+     "sin comprobante"
+    ]
+   ]
+  },
+  {
+   "id": "V06",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "¿Qué hago si me sobró plata de los viáticos?",
+   "claves": [
+    [
+     "devuelv",
+     "devolver",
+     "devoluc"
+    ]
+   ]
+  },
+  {
+   "id": "V07",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "¿Cuándo me pagan lo que gasté de mi bolsillo?",
+   "claves": [
+    [
+     "quincena"
+    ]
+   ]
+  },
+  {
+   "id": "V08",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "¿Me reembolsan una cerveza en la cena del viaje?",
+   "claves": [
+    [
+     "no"
+    ],
+    [
+     "alcoh"
+    ]
+   ]
+  },
+  {
+   "id": "V09",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "¿Puedo tomar un Uber a medianoche?",
+   "claves": [
+    [
+     "22:00",
+     "22.00",
+     "10 de la noche",
+     "10 p"
+    ],
+    [
+     "6:00",
+     "6.00",
+     "6 de la mañana",
+     "6 a"
+    ]
+   ]
+  },
+  {
+   "id": "V10",
+   "tipo": "respondible",
+   "documento": "politica-de-gastos-y-viaticos.md",
+   "pregunta": "¿Cuánto es el tope mensual de la tarjeta corporativa?",
+   "claves": [
+    [
+     "3,000",
+     "3000",
+     "3.000",
+     "tres mil"
+    ]
+   ]
+  },
+  {
+   "id": "N01",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuánto es el sueldo mínimo de un practicante?"
+  },
+  {
+   "id": "N02",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿La empresa da seguro médico privado?"
+  },
+  {
+   "id": "N03",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuál es la capital de Francia?"
+  },
+  {
+   "id": "N04",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuántos días de licencia por paternidad me corresponden?"
+  },
+  {
+   "id": "N05",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuánto cuesta extender la garantía de una laptop a 24 meses?"
+  },
+  {
+   "id": "N06",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Hacen envíos de equipos reparados a provincia?"
+  },
+  {
+   "id": "N07",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuánto me dan de viáticos si viajo al extranjero?"
+  },
+  {
+   "id": "N08",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuál es el horario de atención de la tienda al público?"
+  },
+  {
+   "id": "N09",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuántas horas extra puedo hacer al mes?"
+  }
+ ]
+}

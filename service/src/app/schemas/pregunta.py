@@ -1,9 +1,13 @@
+from typing import Annotated
+
 from pydantic import BaseModel, Field, field_validator
+
+from app.utils.pagination import MAX_ENTERO
 
 
 class PreguntaCreate(BaseModel):
     pregunta: str = Field(min_length=3, max_length=2000, examples=["¿Cuántos días de vacaciones tengo?"])
-    documentos: list[int] | None = Field(
+    documentos: list[Annotated[int, Field(le=MAX_ENTERO)]] | None = Field(
         default=None, max_length=50, description="Buscar solo en estos documentos (por defecto, en todos)."
     )
     max_fragmentos: int | None = Field(
@@ -13,7 +17,7 @@ class PreguntaCreate(BaseModel):
     @field_validator("pregunta")
     @classmethod
     def _limpiar(cls, valor: str) -> str:
-        valor = " ".join(valor.split())
+        valor = " ".join(valor.replace("\x00", " ").split())  # sin caracteres nulos
         if len(valor) < 3:
             raise ValueError("La pregunta es muy corta.")
         return valor
